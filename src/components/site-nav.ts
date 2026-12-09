@@ -46,9 +46,9 @@ export const primaryNav: SiteNavItem[] = [
     name: "Reports",
     href: "/about#reports",
     children: [
-      { name: "2023 Annual Report", href: "/reports/anunual_report_2023.pdf" },
-      { name: "2022 Annual Report", href: "/reports/anunual_report_2022.pdf" },
-      { name: "2021 Annual Report", href: "/reports/anunual_report_2021.pdf" },
+      { name: "2023", href: "/reports/anunual_report_2023.pdf" },
+      { name: "2022", href: "/reports/anunual_report_2022.pdf" },
+      { name: "2021", href: "/reports/anunual_report_2021.pdf" },
     ],
   },
   { name: "Volunteer", href: "/volunteer" },
@@ -87,9 +87,9 @@ export const footerNav: FooterNavColumn[] = [
   {
     heading: "Reports",
     links: [
-      { name: "2023 Annual Report", href: "/reports/anunual_report_2023.pdf" },
-      { name: "2022 Annual Report", href: "/reports/anunual_report_2022.pdf" },
-      { name: "2021 Annual Report", href: "/reports/anunual_report_2021.pdf" },
+      { name: "2023", href: "/reports/anunual_report_2023.pdf" },
+      { name: "2022", href: "/reports/anunual_report_2022.pdf" },
+      { name: "2021", href: "/reports/anunual_report_2021.pdf" },
     ],
   },
   {
