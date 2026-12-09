@@ -17,15 +17,15 @@ export default function ProgramsPage() {
   return (
     <div className="container py-16">
       <Breadcrumbs
-        items={[{ label: "Home", href: "/" }, { label: "Missions" }]}
+        items={[{ label: "Home", href: "/" }, { label: "Programs/Missions" }]}
       />
       <div className="mx-auto max-w-2xl text-center mb-16 mt-8">
         <h1 className="text-4xl font-bold tracking-tight sm:text-5xl mb-4">
-          Our Missions
+          Our Programs &amp; Missions
         </h1>
         <p className="text-lg text-muted-foreground">
           Discover how we are making a lasting impact through our
-          education and healthcare missions across Morocco.
+          education and healthcare programs and missions across Morocco.
         </p>
       </div>
 

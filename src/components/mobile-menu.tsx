@@ -15,28 +15,18 @@ interface MobileMenuProps {
 
 type FlatItem = { name: string; href: string; sub?: boolean };
 
-// Flatten the nav into one clear list: group parents become plain links,
-// their children follow indented (skipping a child that just repeats the
-// parent's destination). No row both navigates and expands.
+// Flatten the nav into one clear list: each group title appears as its
+// own row (a plain link), followed by its subtitles indented with
+// lighter text. No row both navigates and expands.
 function flattenNav(items: SiteNavItem[]): FlatItem[] {
   const flat: FlatItem[] = [];
   for (const item of items) {
-    if (item.children && item.children.length > 0) {
-      // Indent sub-items only when the group itself appears as a row
-      // (Programs → Meknes indented); when a child replaces the group
-      // label (Get Involved → Volunteer), keep siblings at top level.
-      const groupIsRow = item.children.some(
-        (child) => child.href === item.href && child.name === item.name
-      );
+    flat.push({ name: item.name, href: item.href });
+    if (item.children) {
       for (const child of item.children) {
-        flat.push({
-          name: child.name,
-          href: child.href,
-          sub: groupIsRow && child.href !== item.href,
-        });
+        if (child.href === item.href && child.name === item.name) continue;
+        flat.push({ name: child.name, href: child.href, sub: true });
       }
-    } else {
-      flat.push({ name: item.name, href: item.href });
     }
   }
   return flat;
@@ -127,8 +117,8 @@ export function MobileMenu({ navigationItems }: MobileMenuProps) {
                         className={cn(
                           "flex min-h-12 items-center rounded-lg px-3 py-3 font-semibold uppercase tracking-wider text-white transition-colors hover:bg-white/15 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white",
                           item.sub
-                            ? "ml-4 border-l-2 border-white/40 pl-4 text-sm"
-                            : "text-base",
+                            ? "ml-4 border-l-2 border-white/40 pl-4 text-sm font-normal text-white/75"
+                            : "text-base font-semibold",
                           active && "bg-white/20 font-bold underline underline-offset-4"
                         )}
                       >

@@ -31,7 +31,7 @@ export const primaryNav: SiteNavItem[] = [
     ],
   },
   {
-    name: "Missions",
+    name: "Programs/Missions",
     href: "/programs",
     children: [
       {
@@ -66,7 +66,7 @@ export const footerNav: FooterNavColumn[] = [
     ],
   },
   {
-    heading: "Missions",
+    heading: "Programs/Missions",
     links: [
       {
         name: "Meknes Neonatal Training Mission",
