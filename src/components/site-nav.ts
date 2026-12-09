@@ -27,7 +27,6 @@ export const primaryNav: SiteNavItem[] = [
       { name: "Our Story", href: "/about#our-story" },
       { name: "Our Mission", href: "/about#our-mission" },
       { name: "Our Vision", href: "/about#our-vision" },
-      { name: "Reports", href: "/about#reports" },
     ],
   },
   {
@@ -44,6 +43,15 @@ export const primaryNav: SiteNavItem[] = [
     ],
   },
   { name: "Impact", href: "/impact" },
+  {
+    name: "Reports",
+    href: "/about#reports",
+    children: [
+      { name: "2023 Annual Report", href: "/reports/anunual_report_2023.pdf" },
+      { name: "2022 Annual Report", href: "/reports/anunual_report_2022.pdf" },
+      { name: "2021 Annual Report", href: "/reports/anunual_report_2021.pdf" },
+    ],
+  },
   { name: "Volunteer", href: "/volunteer" },
   { name: "Partner With Us", href: "/partner" },
   { name: "Contact", href: "/contact" },
@@ -61,7 +69,6 @@ export const footerNav: FooterNavColumn[] = [
       { name: "Our Story", href: "/about#our-story" },
       { name: "Our Mission", href: "/about#our-mission" },
       { name: "Our Vision", href: "/about#our-vision" },
-      { name: "Reports", href: "/about#reports" },
       { name: "Impact", href: "/impact" },
     ],
   },
@@ -76,6 +83,14 @@ export const footerNav: FooterNavColumn[] = [
       { name: "Healthcare Access Program", href: "/programs#healthcare-access" },
       { name: "Nutrition & Wellness", href: "/programs#nutrition-support" },
       { name: "All Missions", href: "/programs" },
+    ],
+  },
+  {
+    heading: "Reports",
+    links: [
+      { name: "2023 Annual Report", href: "/reports/anunual_report_2023.pdf" },
+      { name: "2022 Annual Report", href: "/reports/anunual_report_2022.pdf" },
+      { name: "2021 Annual Report", href: "/reports/anunual_report_2021.pdf" },
     ],
   },
   {
