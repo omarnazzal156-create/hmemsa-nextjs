@@ -122,6 +122,14 @@ export function MobileMenu({ navigationItems }: MobileMenuProps) {
                           active && "bg-white/20 font-bold underline underline-offset-4"
                         )}
                       >
+                        {item.sub && (
+                          <span
+                            aria-hidden="true"
+                            className="mr-2 text-[10px] leading-none text-white/60"
+                          >
+                            ★
+                          </span>
+                        )}
                         {item.name}
                       </Link>
                     </li>

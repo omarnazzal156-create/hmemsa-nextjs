@@ -57,6 +57,12 @@ export function DesktopNav({ items }: DesktopNavProps) {
                         pathname === child.href && "text-primary"
                       )}
                     >
+                      <span
+                        aria-hidden="true"
+                        className="mr-1.5 text-[9px] leading-none text-muted-foreground"
+                      >
+                        ★
+                      </span>
                       {child.name}
                     </span>
                     {child.description && (
