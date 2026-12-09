@@ -21,18 +21,33 @@ export interface SiteNavItem {
 export const primaryNav: SiteNavItem[] = [
   { name: "Home", href: "/" },
   {
-    name: "Programs",
+    name: "Missions",
     href: "/programs",
     children: [
-      {
-        name: "Programs",
-        href: "/programs",
-        description: "Education and healthcare initiatives across Morocco",
-      },
       {
         name: "Meknes Neonatal Training Mission",
         href: "/programs/meknes-neonatal-training-mission",
         description: "December 2026 — training NICU nurses and midwives",
+      },
+      {
+        name: "Education First Initiative",
+        href: "/programs#education-first",
+        description: "Quality education in the Casablanca Region",
+      },
+      {
+        name: "Healthcare Access Program",
+        href: "/programs#healthcare-access",
+        description: "Medical care for children in Marrakech-Safi",
+      },
+      {
+        name: "Nutrition & Wellness",
+        href: "/programs#nutrition-support",
+        description: "Healthy meals and nutrition education",
+      },
+      {
+        name: "All Missions",
+        href: "/programs",
+        description: "See every HMEMSA mission",
       },
     ],
   },
@@ -99,13 +114,16 @@ export const footerNav: FooterNavColumn[] = [
     ],
   },
   {
-    heading: "Programs",
+    heading: "Missions",
     links: [
-      { name: "Programs", href: "/programs" },
       {
         name: "Meknes Neonatal Training Mission",
         href: "/programs/meknes-neonatal-training-mission",
       },
+      { name: "Education First Initiative", href: "/programs#education-first" },
+      { name: "Healthcare Access Program", href: "/programs#healthcare-access" },
+      { name: "Nutrition & Wellness", href: "/programs#nutrition-support" },
+      { name: "All Missions", href: "/programs" },
     ],
   },
   {

@@ -17,15 +17,15 @@ export default function ProgramsPage() {
   return (
     <div className="container py-16">
       <Breadcrumbs
-        items={[{ label: "Home", href: "/" }, { label: "Programs" }]}
+        items={[{ label: "Home", href: "/" }, { label: "Missions" }]}
       />
       <div className="mx-auto max-w-2xl text-center mb-16 mt-8">
         <h1 className="text-4xl font-bold tracking-tight sm:text-5xl mb-4">
-          Our Programs
+          Our Missions
         </h1>
         <p className="text-lg text-muted-foreground">
-          Discover how were making a lasting impact through our comprehensive
-          education and healthcare initiatives across Morocco.
+          Discover how we are making a lasting impact through our
+          education and healthcare missions across Morocco.
         </p>
       </div>
 
@@ -33,7 +33,8 @@ export default function ProgramsPage() {
         {programs.map((program) => (
           <Card
             key={program.id}
-            className="group hover:shadow-lg transition-shadow"
+            id={program.slug}
+            className="group scroll-mt-24 hover:shadow-lg transition-shadow"
           >
             <CardHeader>
               <div className="mb-4">
@@ -79,6 +80,7 @@ export default function ProgramsPage() {
 const programs = [
   {
     id: 1,
+    slug: "education-first",
     title: "Education First Initiative",
     description:
       "Providing quality education through modern learning facilities and dedicated teachers.",
@@ -90,6 +92,7 @@ const programs = [
   },
   {
     id: 2,
+    slug: "healthcare-access",
     title: "Healthcare Access Program",
     description:
       "Ensuring children have access to essential medical care and preventive services.",
@@ -101,6 +104,7 @@ const programs = [
   },
   {
     id: 3,
+    slug: "nutrition-support",
     title: "Nutrition & Wellness",
     description:
       "Supporting healthy development through balanced nutrition and wellness education.",
@@ -112,6 +116,7 @@ const programs = [
   },
   {
     id: 4,
+    slug: "meknes-neonatal-training",
     title: "Meknes Neonatal Training Mission",
     description:
       "Training NICU nurses and midwives in Meknes in newborn resuscitation, low blood sugar, sepsis, and safe NICU admission — building on the June 2025 workshops that trained 20+ nurses, midwives and physicians.",
