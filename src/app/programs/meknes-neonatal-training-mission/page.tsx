@@ -50,6 +50,7 @@ const PAGE_URL =
 
 const pageSections: SectionNavItem[] = [
   { id: "overview", label: "Overview" },
+  { id: "mission-video", label: "Mission Video (Arabic)" },
   { id: "what-the-team-will-teach", label: "What the Team Will Teach" },
   { id: "meet-the-team", label: "Meet the Team" },
   { id: "our-story-so-far", label: "Our Story So Far" },
@@ -251,7 +252,7 @@ export default function MeknesMissionPage() {
                   variant="outline"
                   className="border-white/60 bg-transparent text-white hover:bg-white/10 hover:text-white"
                 >
-                  <a href="#presentation-video">
+                  <a href="#mission-video">
                     <PlayCircle className="mr-2 h-4 w-4" aria-hidden="true" />
                     Watch the video
                   </a>
@@ -272,6 +273,52 @@ export default function MeknesMissionPage() {
               </p>
             </div>
           </div>
+        </section>
+
+        {/* Mission video (Arabic) */}
+        <section
+          id="mission-video"
+          aria-labelledby="mission-video-heading"
+          className="mt-10 scroll-mt-24"
+        >
+          <h2
+            id="mission-video-heading"
+            className="text-2xl font-bold tracking-tight sm:text-3xl"
+          >
+            Watch the mission video
+          </h2>
+          <p className="mt-2 text-muted-foreground">
+            A short Arabic introduction to the Meknes neonatal training
+            mission — what the team will teach, and why it matters for
+            newborns in Morocco.
+          </p>
+          <Card className="mt-6 overflow-hidden">
+            <div className="bg-black">
+              <video
+                controls
+                preload="metadata"
+                poster="/missions/meknes/mission-video-arabic-poster.png"
+                className="aspect-video w-full"
+                aria-label="Meknes neonatal training mission video in Arabic"
+              >
+                <source
+                  src="/missions/meknes/mission-video-arabic.mp4"
+                  type="video/mp4"
+                />
+                Your browser does not support the video tag. You can{" "}
+                <a href="/missions/meknes/mission-video-arabic.mp4">
+                  download the video
+                </a>{" "}
+                instead.
+              </video>
+            </div>
+            <CardContent className="pt-6">
+              <p className="text-sm text-muted-foreground">
+                Arabic narration, about 2 minutes. Share it with family and
+                community members who want to learn about the mission.
+              </p>
+            </CardContent>
+          </Card>
         </section>
 
         {/* Mobile section menu */}
