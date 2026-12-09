@@ -19,11 +19,16 @@ export interface SiteNavItem {
 }
 
 export const primaryNav: SiteNavItem[] = [
-  { name: "Home", href: "/" },
-  { name: "Story", href: "/about#our-story" },
-  { name: "Mission", href: "/about#our-mission" },
-  { name: "Vision", href: "/about#our-vision" },
-  { name: "Impact", href: "/impact" },
+  {
+    name: "Home",
+    href: "/",
+    children: [
+      { name: "Story", href: "/about#our-story" },
+      { name: "Mission", href: "/about#our-mission" },
+      { name: "Vision", href: "/about#our-vision" },
+      { name: "Impact", href: "/impact" },
+    ],
+  },
   {
     name: "Programs/Missions",
     href: "/programs",
