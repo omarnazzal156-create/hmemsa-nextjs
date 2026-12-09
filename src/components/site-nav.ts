@@ -21,79 +21,31 @@ export interface SiteNavItem {
 export const primaryNav: SiteNavItem[] = [
   { name: "Home", href: "/" },
   {
+    name: "About",
+    href: "/about",
+    children: [
+      { name: "Our Story", href: "/about#our-story" },
+      { name: "Our Mission", href: "/about#our-mission" },
+      { name: "Our Vision", href: "/about#our-vision" },
+      { name: "Reports", href: "/about#reports" },
+    ],
+  },
+  {
     name: "Missions",
     href: "/programs",
     children: [
       {
         name: "Meknes Neonatal Training Mission",
         href: "/programs/meknes-neonatal-training-mission",
-        description: "December 2026 — training NICU nurses and midwives",
       },
-      {
-        name: "Education First Initiative",
-        href: "/programs#education-first",
-        description: "Quality education in the Casablanca Region",
-      },
-      {
-        name: "Healthcare Access Program",
-        href: "/programs#healthcare-access",
-        description: "Medical care for children in Marrakech-Safi",
-      },
-      {
-        name: "Nutrition & Wellness",
-        href: "/programs#nutrition-support",
-        description: "Healthy meals and nutrition education",
-      },
-      {
-        name: "All Missions",
-        href: "/programs",
-        description: "See every HMEMSA mission",
-      },
+      { name: "Education First Initiative", href: "/programs#education-first" },
+      { name: "Healthcare Access Program", href: "/programs#healthcare-access" },
+      { name: "Nutrition & Wellness", href: "/programs#nutrition-support" },
     ],
   },
   { name: "Impact", href: "/impact" },
-  {
-    name: "About",
-    href: "/about",
-    children: [
-      {
-        name: "Our Story",
-        href: "/about#our-story",
-        description: "Who HMEMSA is and how it began",
-      },
-      {
-        name: "Our Mission",
-        href: "/about#our-mission",
-        description: "What we work to do",
-      },
-      {
-        name: "Our Vision",
-        href: "/about#our-vision",
-        description: "The future we work toward",
-      },
-      {
-        name: "Reports",
-        href: "/about#reports",
-        description: "Annual impact reports",
-      },
-    ],
-  },
-  {
-    name: "Get Involved",
-    href: "/volunteer",
-    children: [
-      {
-        name: "Volunteer",
-        href: "/volunteer",
-        description: "Give your time and skills",
-      },
-      {
-        name: "Partner With Us",
-        href: "/partner",
-        description: "Join forces with Hmemsa",
-      },
-    ],
-  },
+  { name: "Volunteer", href: "/volunteer" },
+  { name: "Partner With Us", href: "/partner" },
   { name: "Contact", href: "/contact" },
 ];
 
