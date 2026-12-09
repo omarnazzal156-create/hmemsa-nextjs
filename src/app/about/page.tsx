@@ -15,7 +15,7 @@ export default function AboutPage() {
     <main>
       <div className="container pt-6">
         <Breadcrumbs
-          items={[{ label: "Home", href: "/" }, { label: "About" }]}
+          items={[{ label: "Home", href: "/" }, { label: "Story" }]}
         />
       </div>
       <AboutHero />

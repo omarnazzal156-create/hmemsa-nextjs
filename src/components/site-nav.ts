@@ -63,7 +63,7 @@ export interface FooterNavColumn {
 
 export const footerNav: FooterNavColumn[] = [
   {
-    heading: "About",
+    heading: "Home",
     links: [
       { name: "Story", href: "/about#our-story" },
       { name: "Mission", href: "/about#our-mission" },
