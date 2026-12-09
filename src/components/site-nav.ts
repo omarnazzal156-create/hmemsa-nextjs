@@ -20,9 +20,9 @@ export interface SiteNavItem {
 
 export const primaryNav: SiteNavItem[] = [
   { name: "Home", href: "/" },
-  { name: "Our Story", href: "/about#our-story" },
-  { name: "Our Mission", href: "/about#our-mission" },
-  { name: "Our Vision", href: "/about#our-vision" },
+  { name: "Story", href: "/about#our-story" },
+  { name: "Mission", href: "/about#our-mission" },
+  { name: "Vision", href: "/about#our-vision" },
   { name: "Impact", href: "/impact" },
   {
     name: "Programs/Missions",
@@ -60,9 +60,9 @@ export const footerNav: FooterNavColumn[] = [
   {
     heading: "About",
     links: [
-      { name: "Our Story", href: "/about#our-story" },
-      { name: "Our Mission", href: "/about#our-mission" },
-      { name: "Our Vision", href: "/about#our-vision" },
+      { name: "Story", href: "/about#our-story" },
+      { name: "Mission", href: "/about#our-mission" },
+      { name: "Vision", href: "/about#our-vision" },
       { name: "Impact", href: "/impact" },
     ],
   },

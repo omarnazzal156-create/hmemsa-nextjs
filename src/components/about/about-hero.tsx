@@ -16,7 +16,7 @@ export function AboutHero() {
             id="our-story"
             className="scroll-mt-24 text-4xl font-bold tracking-tight sm:text-5xl mb-6"
           >
-            Our Story
+            Story
           </h1>
           <p className="text-lg text-muted-foreground">
             Home of Moroccan Educators & Students in America (HMEMSA) is a
@@ -33,7 +33,7 @@ export function AboutHero() {
             id="our-mission"
             className="scroll-mt-24 text-4xl font-bold tracking-tight sm:text-5xl mb-6 mt-16"
           >
-            Our Mission
+            Mission
           </h2>
           <p className="text-lg text-muted-foreground">
             To contribute to the development of Morocco through services and
@@ -45,7 +45,7 @@ export function AboutHero() {
             id="our-vision"
             className="scroll-mt-24 text-4xl font-bold tracking-tight sm:text-5xl mb-6 mt-16"
           >
-            Our Vision
+            Vision
           </h2>
           <p className="text-lg text-muted-foreground">
             A Morocco where every child has access to quality education and
