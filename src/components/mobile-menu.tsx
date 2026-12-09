@@ -88,7 +88,7 @@ export function MobileMenu({ navigationItems }: MobileMenuProps) {
             aria-label="Site menu"
             className="fixed inset-y-0 left-0 z-[70] flex w-80 max-w-[85vw] flex-col overflow-y-auto bg-primary text-white shadow-2xl animate-in slide-in-from-left duration-200 md:hidden"
           >
-            <div className="flex h-16 shrink-0 items-center justify-between border-b border-white/25 px-4">
+            <div className="flex h-14 shrink-0 items-center justify-between border-b border-white/25 px-4">
               <span className="text-lg font-bold uppercase tracking-widest">
                 HMEMSA
               </span>
@@ -102,8 +102,8 @@ export function MobileMenu({ navigationItems }: MobileMenuProps) {
                 <X className="h-6 w-6" aria-hidden="true" />
               </Button>
             </div>
-            <nav aria-label="Mobile" className="px-3 py-4">
-              <ul className="space-y-1">
+            <nav aria-label="Mobile" className="px-3 py-2">
+              <ul className="space-y-0">
                 {flatItems.map((item) => {
                   const active = item.sub
                     ? pathname === item.href
@@ -115,10 +115,10 @@ export function MobileMenu({ navigationItems }: MobileMenuProps) {
                         aria-current={active ? "page" : undefined}
                         onClick={() => setIsOpen(false)}
                         className={cn(
-                          "flex min-h-12 items-center rounded-lg px-3 py-3 font-semibold uppercase tracking-wider text-white transition-colors hover:bg-white/15 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white",
+                          "flex items-center rounded-lg px-3 font-semibold uppercase tracking-wider text-white transition-colors hover:bg-white/15 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white",
                           item.sub
-                            ? "ml-4 border-l-2 border-white/40 pl-4 text-sm font-normal text-white/75"
-                            : "text-base font-semibold",
+                            ? "ml-5 py-1 text-[13px] font-normal leading-tight text-white/75"
+                            : "mt-2 py-1.5 text-[15px] font-semibold leading-tight first:mt-0",
                           active && "bg-white/20 font-bold underline underline-offset-4"
                         )}
                       >
@@ -136,11 +136,11 @@ export function MobileMenu({ navigationItems }: MobileMenuProps) {
                   );
                 })}
               </ul>
-              <div className="mt-5 border-t border-white/25 px-1 pt-5">
+              <div className="mt-3 border-t border-white/25 px-1 pt-3">
                 <Button
                   asChild
                   size="lg"
-                  className="w-full bg-white font-bold uppercase tracking-wider text-primary hover:bg-white/90"
+                  className="h-11 w-full bg-white font-bold uppercase tracking-wider text-primary hover:bg-white/90"
                 >
                   <Link href="/donate" onClick={() => setIsOpen(false)}>
                     <Heart className="mr-2 h-5 w-5" aria-hidden="true" />
