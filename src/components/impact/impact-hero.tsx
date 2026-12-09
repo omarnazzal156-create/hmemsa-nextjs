@@ -18,12 +18,12 @@ export function ImpactHero() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
-          className="max-w-3xl mx-auto text-center"
+          className="max-w-3xl mx-auto"
         >
-          <h1 className="text-4xl md:text-5xl font-bold mb-6">
+          <h1 className="text-center text-4xl md:text-5xl font-bold mb-6">
             Making a Lasting Impact
           </h1>
-          <p className="text-lg md:text-xl text-white/90 mb-8">
+          <p className="text-justify text-lg md:text-xl leading-relaxed text-white/90 mb-8">
             Through education and healthcare initiatives, we&apos;re transforming lives
             and building a brighter future for Morocco&apos;s children.
           </p>

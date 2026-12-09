@@ -10,15 +10,15 @@ export function AboutHero() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
-          className="max-w-3xl mx-auto text-center"
+          className="max-w-3xl mx-auto"
         >
           <h1
             id="our-story"
-            className="scroll-mt-24 text-4xl font-bold tracking-tight sm:text-5xl mb-6"
+            className="scroll-mt-24 text-center text-4xl font-bold tracking-tight sm:text-5xl mb-6"
           >
             Story
           </h1>
-          <p className="text-lg text-muted-foreground">
+          <p className="text-justify text-lg leading-relaxed text-muted-foreground">
             Home of Moroccan Educators & Students in America (HMEMSA) is a
             registered 501(c)(3) non-profit organization dedicated to fostering
             the development and enrichment of vulnerable communities in Morocco
@@ -31,11 +31,11 @@ export function AboutHero() {
 
           <h2
             id="our-mission"
-            className="scroll-mt-24 text-4xl font-bold tracking-tight sm:text-5xl mb-6 mt-16"
+            className="scroll-mt-24 text-center text-4xl font-bold tracking-tight sm:text-5xl mb-6 mt-16"
           >
             Mission
           </h2>
-          <p className="text-lg text-muted-foreground">
+          <p className="text-justify text-lg leading-relaxed text-muted-foreground">
             To contribute to the development of Morocco through services and
             exchange of expertise between Moroccan and American educators,
             professionals and students.
@@ -43,11 +43,11 @@ export function AboutHero() {
 
           <h2
             id="our-vision"
-            className="scroll-mt-24 text-4xl font-bold tracking-tight sm:text-5xl mb-6 mt-16"
+            className="scroll-mt-24 text-center text-4xl font-bold tracking-tight sm:text-5xl mb-6 mt-16"
           >
             Vision
           </h2>
-          <p className="text-lg text-muted-foreground">
+          <p className="text-justify text-lg leading-relaxed text-muted-foreground">
             A Morocco where every child has access to quality education and
             healthcare — and where Moroccan professionals at home and abroad
             work together so that knowledge, skills, and opportunity reach
