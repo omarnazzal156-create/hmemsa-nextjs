@@ -32,7 +32,7 @@ export function DesktopNav({ items }: DesktopNavProps) {
             <DropdownMenuTrigger
               aria-label={`${item.name} menu`}
               className={cn(
-                "inline-flex items-center gap-1 rounded-md px-2 py-1.5 text-sm font-medium transition-colors hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 data-[state=open]:text-primary",
+                "inline-flex items-center gap-1 rounded-md px-2 py-1.5 text-[13px] font-semibold uppercase tracking-wider transition-colors hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 data-[state=open]:text-primary",
                 isNavItemActive(pathname, item.href)
                   ? "text-primary"
                   : "text-muted-foreground"

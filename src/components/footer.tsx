@@ -9,13 +9,13 @@ interface FooterProps {
 
 const socialLinks = [
   {
-    name: "Hmemsa on Facebook",
+    name: "HMEMSA on Facebook",
     href: "https://www.facebook.com/HMEMSA",
     Icon: Facebook,
   },
-  { name: "Hmemsa on X (Twitter)", href: "https://x.com/HMEMSA", Icon: Twitter },
+  { name: "HMEMSA on X", href: "https://x.com/HMEMSA", Icon: Twitter },
   {
-    name: "Hmemsa on Instagram",
+    name: "HMEMSA on Instagram",
     href: "https://www.instagram.com/hmemsa/",
     Icon: Instagram,
   },
@@ -67,13 +67,13 @@ export function Footer({ settings: _settings }: FooterProps) {
                 href="/contact"
                 className="text-muted-foreground hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring rounded-sm"
               >
-                Contact Us
+                Contact
               </Link>
             </p>
           </div>
         </nav>
         <div className="mt-16 border-t pt-8 text-center text-muted-foreground">
-          <p>© {new Date().getFullYear()} Hmemsa. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} HMEMSA. All rights reserved.</p>
         </div>
       </div>
     </footer>

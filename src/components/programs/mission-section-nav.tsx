@@ -67,7 +67,7 @@ export function MissionSectionNav({
   if (variant === "chips") {
     return (
       <nav aria-label="On this page" className="lg:hidden">
-        <ul className="-mx-1 flex gap-2 overflow-x-auto px-1 pb-2 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+        <ul className="flex flex-wrap gap-2 pb-2">
           {sections.map((section) => (
             <li key={section.id} className="shrink-0">
               <a

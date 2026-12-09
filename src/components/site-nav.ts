@@ -25,7 +25,7 @@ export const primaryNav: SiteNavItem[] = [
     href: "/programs",
     children: [
       {
-        name: "All Programs",
+        name: "Programs",
         href: "/programs",
         description: "Education and healthcare initiatives across Morocco",
       },
@@ -66,15 +66,14 @@ export const footerNav: FooterNavColumn[] = [
   {
     heading: "About",
     links: [
-      { name: "Our Mission", href: "/about" },
-      { name: "Our Impact", href: "/impact" },
-      { name: "Contact Us", href: "/contact" },
+      { name: "About", href: "/about" },
+      { name: "Impact", href: "/impact" },
     ],
   },
   {
     heading: "Programs",
     links: [
-      { name: "All Programs", href: "/programs" },
+      { name: "Programs", href: "/programs" },
       {
         name: "Meknes Neonatal Training Mission",
         href: "/programs/meknes-neonatal-training-mission",

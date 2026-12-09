@@ -19,6 +19,12 @@ import {
   MissionSectionNav,
   type SectionNavItem,
 } from "@/components/programs/mission-section-nav";
+import { AutoplayVideo } from "@/components/programs/autoplay-video";
+import {
+  NotesWall,
+  type VisitorNote,
+} from "@/components/programs/notes-wall";
+import { client } from "@/sanity/client";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import {
   MapPin,
@@ -49,14 +55,30 @@ const PAGE_URL =
 
 const pageSections: SectionNavItem[] = [
   { id: "overview", label: "Overview" },
-  { id: "mission-video", label: "Mission Video (Arabic)" },
+  { id: "fundraising-campaign", label: "Fundraising Campaign" },
+  { id: "mission-video", label: "Mission Video" },
+  { id: "mission-video-arabic", label: "Arabic Video" },
+  { id: "mission-video-urdu", label: "Urdu Video" },
+  { id: "mission-video-spanish", label: "Spanish Video" },
   { id: "what-the-team-will-teach", label: "What the Team Will Teach" },
   { id: "meet-the-team", label: "Meet the Team" },
   { id: "our-story-so-far", label: "Our Story So Far" },
   { id: "presentation-video", label: "Presentation & Video" },
-  { id: "details-coming-soon", label: "Details Coming Soon" },
+  { id: "notes-and-questions", label: "Notes & Questions" },
   { id: "donate-and-share", label: "Donate & Share" },
 ];
+
+const videoLanguages = [
+  { id: "mission-video", label: "English" },
+  { id: "mission-video-arabic", label: "العربية" },
+  { id: "mission-video-urdu", label: "اردو" },
+  { id: "mission-video-spanish", label: "Español" },
+];
+
+const RAISED = 10451;
+const GOAL = 25000;
+const SUPPORTERS = 58;
+const RAISED_AS_OF = "Dec 9, 2026";
 
 const trainingTopics = [
   {
@@ -183,7 +205,13 @@ const story = [
   },
 ];
 
-export default function MeknesMissionPage() {
+export default async function MeknesMissionPage() {
+  const notes: VisitorNote[] = await client
+    .fetch(
+      `*[_type == "visitorNote" && approved == true] | order(_createdAt desc) [0...50] { _id, name, kind, message, _createdAt }`,
+    )
+    .catch(() => []);
+  const progress = Math.round((RAISED / GOAL) * 100);
   return (
     <div className="container py-10 sm:py-16">
       <div className="mx-auto max-w-6xl lg:grid lg:grid-cols-[13rem_minmax(0,1fr)] lg:gap-10">
@@ -196,7 +224,7 @@ export default function MeknesMissionPage() {
             items={[
               { label: "Home", href: "/" },
               { label: "Programs", href: "/programs" },
-              { label: "Meknes Neonatal Training Mission" },
+              { label: "Meknes Mission" },
             ]}
           />
         </div>
@@ -245,7 +273,7 @@ export default function MeknesMissionPage() {
                     rel="noopener noreferrer"
                   >
                     <Heart className="mr-2 h-4 w-4" aria-hidden="true" />
-                    Donate on LaunchGood
+                    Donate Now
                   </a>
                 </Button>
                 <Button
@@ -277,11 +305,97 @@ export default function MeknesMissionPage() {
           </div>
         </section>
 
-        {/* Mission video (Arabic) */}
+        {/* Fundraising campaign */}
+        <section
+          id="fundraising-campaign"
+          aria-labelledby="fundraising-heading"
+          className="mt-10 scroll-mt-24 rounded-3xl bg-gradient-to-br from-primary via-primary to-secondary p-8 text-white shadow-lg sm:p-10"
+        >
+          <h2
+            id="fundraising-heading"
+            className="text-3xl font-bold tracking-tight sm:text-4xl"
+          >
+            Help us raise $25,000 to save newborns in Meknes
+          </h2>
+          <p className="mt-3 max-w-2xl text-lg text-white/90">
+            Your donation trains NICU nurses and midwives and provides
+            life-saving supplies for newborn babies.
+          </p>
+
+          <div className="mt-8">
+            <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
+              <span className="text-3xl font-bold">
+                ${RAISED.toLocaleString("en-US")} raised
+              </span>
+              <span className="text-lg text-white/85">
+                of ${GOAL.toLocaleString("en-US")}
+              </span>
+            </div>
+            <div
+              className="mt-3 h-4 w-full overflow-hidden rounded-full bg-white/25"
+              role="progressbar"
+              aria-valuenow={progress}
+              aria-valuemin={0}
+              aria-valuemax={100}
+              aria-label={`${progress}% of the $25,000 goal raised`}
+            >
+              <div
+                className="h-full rounded-full bg-amber-300"
+                style={{ width: `${progress}%` }}
+              />
+            </div>
+            <p className="mt-2 text-white/85">
+              {progress}% of the goal &middot; {SUPPORTERS} people have
+              donated <span className="text-white/70">(as of {RAISED_AS_OF})</span>
+            </p>
+          </div>
+
+          <Button
+            asChild
+            size="lg"
+            className="mt-8 w-full bg-white px-10 py-7 text-xl font-bold text-primary shadow-xl hover:bg-white/90 sm:w-auto"
+          >
+            <a
+              href={LAUNCHGOOD_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <Heart className="mr-2 h-6 w-6" aria-hidden="true" />
+              Donate Now
+            </a>
+          </Button>
+
+          <div className="mt-5 flex flex-wrap gap-x-6 gap-y-2 text-sm">
+            <a
+              href={`https://wa.me/?text=${encodeURIComponent(
+                `Help save newborn lives in Meknes, Morocco — HMEMSA's neonatal training mission: ${PAGE_URL}`
+              )}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 font-medium text-white underline-offset-4 hover:underline"
+            >
+              <Share2 className="h-4 w-4" aria-hidden="true" />
+              Share on WhatsApp
+            </a>
+            <a
+              href={`mailto:?subject=${encodeURIComponent(
+                "Meknes Neonatal Training Mission — HMEMSA"
+              )}&body=${encodeURIComponent(
+                `Help save newborn lives in Meknes, Morocco — HMEMSA's neonatal training mission:\n${PAGE_URL}\n\nDonate: ${LAUNCHGOOD_URL}`
+              )}`}
+              className="inline-flex items-center gap-1.5 font-medium text-white underline-offset-4 hover:underline"
+            >
+              <Share2 className="h-4 w-4" aria-hidden="true" />
+              Share by email
+            </a>
+          </div>
+        </section>
+
+        {/* Mission video (English) */}
         <section
           id="mission-video"
           aria-labelledby="mission-video-heading"
-          className="mt-10 scroll-mt-24"
+          className="mt-14 scroll-mt-24"
         >
           <h2
             id="mission-video-heading"
@@ -290,9 +404,58 @@ export default function MeknesMissionPage() {
             Watch the mission video
           </h2>
           <p className="mt-2 text-muted-foreground">
-            A short Arabic introduction to the Meknes neonatal training
-            mission — what the team will teach, and why it matters for
-            newborns in Morocco.
+            See what the December 2026 mission will do — and why every
+            newborn&apos;s first minute matters.
+          </p>
+          <div
+            className="mt-5 flex flex-wrap gap-2"
+            role="navigation"
+            aria-label="Choose the video language"
+          >
+            {videoLanguages.map((lang, index) => (
+              <a
+                key={lang.id}
+                href={`#${lang.id}`}
+                className={`inline-flex min-h-11 items-center rounded-full border px-4 py-2 text-sm font-semibold transition ${
+                  index === 0
+                    ? "border-primary bg-primary text-primary-foreground"
+                    : "border-input bg-background hover:bg-muted"
+                }`}
+                aria-current={index === 0 ? "true" : undefined}
+              >
+                {lang.label}
+              </a>
+            ))}
+          </div>
+          <Card className="mt-4 overflow-hidden">
+            <AutoplayVideo
+              src="/missions/meknes/mission-video-english.mp4"
+              poster="/missions/meknes/mission-video-english-poster.png"
+              label="Meknes neonatal training mission video in English"
+            />
+            <CardContent className="pt-6">
+              <p className="text-sm text-muted-foreground">
+                English narration, about 2 minutes. Also available in
+                Arabic, Urdu, and Spanish below — tap a language above.
+              </p>
+            </CardContent>
+          </Card>
+        </section>
+
+        {/* Mission video (Arabic) */}
+        <section
+          id="mission-video-arabic"
+          aria-labelledby="mission-video-arabic-heading"
+          className="mt-14 scroll-mt-24"
+        >
+          <h2
+            id="mission-video-arabic-heading"
+            className="text-2xl font-bold tracking-tight sm:text-3xl"
+          >
+            Mission video in Arabic (العربية)
+          </h2>
+          <p className="mt-2 text-muted-foreground" lang="ar" dir="rtl">
+            مقدمة قصيرة بالعربية عن مهمة مكناس لتدريب فرق حديثي الولادة.
           </p>
           <Card className="mt-6 overflow-hidden">
             <div className="bg-black">
@@ -318,6 +481,93 @@ export default function MeknesMissionPage() {
               <p className="text-sm text-muted-foreground">
                 Arabic narration, about 2 minutes. Share it with family and
                 community members who want to learn about the mission.
+              </p>
+            </CardContent>
+          </Card>
+        </section>
+
+        {/* Mission video (Urdu) */}
+        <section
+          id="mission-video-urdu"
+          aria-labelledby="mission-video-urdu-heading"
+          className="mt-14 scroll-mt-24"
+        >
+          <h2
+            id="mission-video-urdu-heading"
+            className="text-2xl font-bold tracking-tight sm:text-3xl"
+          >
+            Mission video in Urdu (اردو)
+          </h2>
+          <p className="mt-2 text-muted-foreground" lang="ur" dir="rtl">
+            مکناس نوزائیدہ بچوں کی تربیتی مشن کا اردو میں مختصر تعارف۔
+          </p>
+          <Card className="mt-6 overflow-hidden">
+            <div className="bg-black">
+              <video
+                controls
+                preload="metadata"
+                poster="/missions/meknes/mission-video-urdu-poster.png"
+                className="aspect-video w-full"
+                aria-label="Meknes neonatal training mission video in Urdu"
+              >
+                <source
+                  src="/missions/meknes/mission-video-urdu.mp4"
+                  type="video/mp4"
+                />
+                Your browser does not support the video tag. You can{" "}
+                <a href="/missions/meknes/mission-video-urdu.mp4">
+                  download the video
+                </a>{" "}
+                instead.
+              </video>
+            </div>
+            <CardContent className="pt-6">
+              <p className="text-sm text-muted-foreground">
+                Urdu narration, about 2 minutes.
+              </p>
+            </CardContent>
+          </Card>
+        </section>
+
+        {/* Mission video (Spanish) */}
+        <section
+          id="mission-video-spanish"
+          aria-labelledby="mission-video-spanish-heading"
+          className="mt-14 scroll-mt-24"
+        >
+          <h2
+            id="mission-video-spanish-heading"
+            className="text-2xl font-bold tracking-tight sm:text-3xl"
+          >
+            Mission video in Spanish (Español)
+          </h2>
+          <p className="mt-2 text-muted-foreground" lang="es">
+            Una breve presentación en español de la misión de formación
+            neonatal en Mequinez.
+          </p>
+          <Card className="mt-6 overflow-hidden">
+            <div className="bg-black">
+              <video
+                controls
+                preload="metadata"
+                poster="/missions/meknes/mission-video-spanish-poster.png"
+                className="aspect-video w-full"
+                aria-label="Meknes neonatal training mission video in Spanish"
+              >
+                <source
+                  src="/missions/meknes/mission-video-spanish.mp4"
+                  type="video/mp4"
+                />
+                Your browser does not support the video tag. You can{" "}
+                <a href="/missions/meknes/mission-video-spanish.mp4">
+                  download the video
+                </a>{" "}
+                instead.
+              </video>
+            </div>
+            <CardContent className="pt-6">
+              <p className="text-sm text-muted-foreground">
+                Spanish narration, about 2 minutes.
               </p>
             </CardContent>
           </Card>
@@ -540,10 +790,6 @@ export default function MeknesMissionPage() {
                 slides={presentationSlides}
                 label="HMEMSA Neonatal Health Education Program presentation slides"
               />
-              <p className="mt-3 text-sm text-muted-foreground">
-                Browse all 9 slides without downloading anything — use the
-                arrows, the dots, or your keyboard&apos;s arrow keys.
-              </p>
             </CardContent>
             <div className="bg-black">
               <video
@@ -596,6 +842,25 @@ export default function MeknesMissionPage() {
         </section>
 
         {/* Details coming soon */}
+        {/* Notes & questions */}
+        <section
+          id="notes-and-questions"
+          aria-labelledby="notes-heading"
+          className="mt-14 scroll-mt-24"
+        >
+          <h2
+            id="notes-heading"
+            className="text-2xl font-bold tracking-tight sm:text-3xl"
+          >
+            Leave a note or ask a question
+          </h2>
+          <p className="mt-2 text-muted-foreground">
+            A kind word, a dua, or a question for the team — read what
+            others have shared, and add yours.
+          </p>
+          <NotesWall notes={notes} />
+        </section>
+
         <section
           id="details-coming-soon"
           aria-labelledby="details-heading"

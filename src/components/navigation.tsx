@@ -84,27 +84,30 @@ export function Navigation({ settings }: NavigationProps) {
   const navigationItems = [...primaryNav, ...getExtraSanityNavItems(settings)];
 
   return (
-    <header className="bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60 sticky top-0 z-50 w-full border-b">
+    <header className="sticky top-0 z-50 w-full border-b bg-background shadow-sm">
       <div className="mx-auto max-w-[1440px] h-16 px-4 sm:px-6 lg:px-8">
-        <div className="relative flex h-16 items-center justify-between">
+        <div className="relative flex h-16 items-center gap-2">
+          {/* Mobile menu button (left) */}
+          <MobileMenu navigationItems={navigationItems} />
+
           {/* Logo Section */}
           <div className="flex items-center">
             <Link
               href="/"
-              aria-label="Hmemsa — home"
+              aria-label="HMEMSA — home"
               className="flex items-center space-x-2 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
             >
               {settings?.logo?.image?.asset ? (
                 <Image
                   src={urlForImage(settings.logo.image.asset).url()}
-                  alt={settings.logo.image.alt || settings.siteName || "Hmemsa"}
+                  alt={settings.logo.image.alt || "HMEMSA"}
                   width={120}
                   height={40}
                   className="h-10 w-auto"
                 />
               ) : (
-                <span className="font-bold text-xl">
-                  {settings?.siteName || "Hmemsa"}
+                <span className="font-bold text-xl uppercase tracking-wide">
+                  HMEMSA
                 </span>
               )}
             </Link>
@@ -113,13 +116,10 @@ export function Navigation({ settings }: NavigationProps) {
           {/* Desktop Navigation */}
           <DesktopNav items={navigationItems} />
 
-          {/* Desktop Donate Button */}
-          <div className="hidden md:flex items-center">
-            <DonateButton />
+          {/* Donate Button */}
+          <div className="ml-auto flex items-center md:ml-0">
+            <DonateButton className="h-9 px-3 sm:h-10 sm:px-4" />
           </div>
-
-          {/* Mobile Menu */}
-          <MobileMenu navigationItems={navigationItems} />
         </div>
       </div>
     </header>

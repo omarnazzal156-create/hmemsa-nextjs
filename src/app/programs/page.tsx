@@ -67,9 +67,7 @@ export default function ProgramsPage() {
                 <Button asChild className="w-full mt-6">
                   <Link href={program.href}>Learn More</Link>
                 </Button>
-              ) : (
-                <Button className="w-full mt-6">Learn More</Button>
-              )}
+              ) : null}
             </CardContent>
           </Card>
         ))}

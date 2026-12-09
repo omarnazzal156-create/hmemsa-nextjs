@@ -96,55 +96,35 @@ export function PresentationSlideshow({
         </Button>
       </Carousel>
 
-      <div className="mt-4 flex flex-wrap items-center justify-between gap-3">
-        <Button
-          type="button"
-          variant="outline"
-          onClick={() => api?.scrollPrev()}
+      <div className="mt-4 flex items-center justify-center gap-3">
+        <div
+          className="flex items-center gap-1.5"
+          role="tablist"
+          aria-label="Choose a slide"
         >
-          <ChevronLeft className="mr-1 h-4 w-4" aria-hidden="true" />
-          Previous
-        </Button>
-
-        <div className="flex items-center gap-3">
-          <div
-            className="flex items-center gap-1.5"
-            role="tablist"
-            aria-label="Choose a slide"
-          >
-            {slides.map((slide, index) => (
-              <button
-                key={slide.src}
-                type="button"
-                role="tab"
-                aria-selected={index === current}
-                aria-label={`Go to slide ${index + 1} of ${count}`}
-                onClick={() => api?.scrollTo(index)}
-                className={cn(
-                  "h-2.5 rounded-full transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2",
-                  index === current
-                    ? "w-6 bg-primary"
-                    : "w-2.5 bg-muted-foreground/30 hover:bg-muted-foreground/50"
-                )}
-              />
-            ))}
-          </div>
-          <p
-            className="text-sm tabular-nums text-muted-foreground"
-            aria-live="polite"
-          >
-            {current + 1} / {count}
-          </p>
+          {slides.map((slide, index) => (
+            <button
+              key={slide.src}
+              type="button"
+              role="tab"
+              aria-selected={index === current}
+              aria-label={`Go to slide ${index + 1} of ${count}`}
+              onClick={() => api?.scrollTo(index)}
+              className={cn(
+                "h-2.5 rounded-full transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2",
+                index === current
+                  ? "w-6 bg-primary"
+                  : "w-2.5 bg-muted-foreground/30 hover:bg-muted-foreground/50"
+              )}
+            />
+          ))}
         </div>
-
-        <Button
-          type="button"
-          variant="outline"
-          onClick={() => api?.scrollNext()}
+        <p
+          className="text-sm tabular-nums text-muted-foreground"
+          aria-live="polite"
         >
-          Next
-          <ChevronRight className="ml-1 h-4 w-4" aria-hidden="true" />
-        </Button>
+          {current + 1} / {count}
+        </p>
       </div>
     </div>
   );

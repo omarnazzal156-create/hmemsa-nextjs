@@ -74,6 +74,16 @@ export default function DonatePage() {
                 today. You will complete your donation on LaunchGood&apos;s
                 website.
               </p>
+              <p className="text-sm text-muted-foreground">
+                Have a question?{" "}
+                <Link
+                  href="/programs/meknes-neonatal-training-mission#notes-and-questions"
+                  className="font-medium text-primary underline-offset-4 hover:underline"
+                >
+                  Leave us a note
+                </Link>{" "}
+                — we read every one.
+              </p>
             </CardContent>
           </Card>
 
