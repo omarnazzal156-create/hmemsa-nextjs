@@ -11,11 +11,15 @@ import { Button } from "@/components/ui/button";
 import { MapPin, Users, Calendar } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
+import { Breadcrumbs } from "@/components/breadcrumbs";
 
 export default function ProgramsPage() {
   return (
     <div className="container py-16">
-      <div className="mx-auto max-w-2xl text-center mb-16">
+      <Breadcrumbs
+        items={[{ label: "Home", href: "/" }, { label: "Programs" }]}
+      />
+      <div className="mx-auto max-w-2xl text-center mb-16 mt-8">
         <h1 className="text-4xl font-bold tracking-tight sm:text-5xl mb-4">
           Our Programs
         </h1>

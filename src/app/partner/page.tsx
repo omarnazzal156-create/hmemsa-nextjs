@@ -10,6 +10,7 @@ export default function PartnerPage() {
       <PageHeader
         title="Partner With Us"
         description="Join forces with Hmemsa to create lasting impact in Moroccan children's lives through strategic partnerships and collaborative initiatives."
+        breadcrumb={[{ label: "Home", href: "/" }, { label: "Partner" }]}
       />
 
       <div className="content-wrapper py-12">

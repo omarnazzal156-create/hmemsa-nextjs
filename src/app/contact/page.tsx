@@ -6,6 +6,7 @@ import { OfficeMap } from "@/components/contact/office-map";
 import { SocialFeed } from "@/components/contact/social-feed";
 import { ContactFaq } from "@/components/contact/contact-faq";
 import { WhatsAppButton } from "@/components/contact/whatsapp-button";
+import { Breadcrumbs } from "@/components/breadcrumbs";
 
 export const metadata = {
   title: "Contact Us | Hmemsa",
@@ -16,6 +17,11 @@ export const metadata = {
 export default function ContactPage() {
   return (
     <main className="min-h-screen">
+      <div className="container pt-6">
+        <Breadcrumbs
+          items={[{ label: "Home", href: "/" }, { label: "Contact" }]}
+        />
+      </div>
       <ContactHero />
       <div className="container py-12">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">

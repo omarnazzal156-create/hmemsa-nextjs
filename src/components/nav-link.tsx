@@ -4,6 +4,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { cn } from "@/lib/utils";
+import { isNavItemActive } from "@/components/site-nav";
 
 interface NavLinkProps {
   href: string;
@@ -14,13 +15,15 @@ interface NavLinkProps {
 
 export function NavLink({ href, children, className, onClick }: NavLinkProps) {
   const pathname = usePathname();
+  const isActive = isNavItemActive(pathname, href);
 
   return (
     <Link
       href={href}
+      aria-current={isActive ? "page" : undefined}
       className={cn(
-        "text-sm font-medium transition-colors hover:text-primary",
-        pathname === href ? "text-primary" : "text-muted-foreground",
+        "rounded-md px-2 py-1.5 text-sm font-medium transition-colors hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2",
+        isActive ? "text-primary" : "text-muted-foreground",
         className
       )}
       onClick={onClick}

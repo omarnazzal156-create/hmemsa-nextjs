@@ -2,7 +2,6 @@ export const dynamic = "force-dynamic";
 
 import type { Metadata } from "next";
 import Image from "next/image";
-import Link from "next/link";
 import {
   Card,
   CardContent,
@@ -20,6 +19,7 @@ import {
   MissionSectionNav,
   type SectionNavItem,
 } from "@/components/programs/mission-section-nav";
+import { Breadcrumbs } from "@/components/breadcrumbs";
 import {
   MapPin,
   Users,
@@ -28,7 +28,6 @@ import {
   Baby,
   Stethoscope,
   ShieldPlus,
-  ArrowLeft,
   Heart,
   PlayCircle,
   FileText,
@@ -192,12 +191,15 @@ export default function MeknesMissionPage() {
           <MissionSectionNav variant="sidebar" sections={pageSections} />
         </aside>
         <div className="mx-auto w-full max-w-4xl lg:mx-0">
-        <Button asChild variant="ghost" className="mb-6 -ml-4">
-          <Link href="/programs">
-            <ArrowLeft className="mr-2 h-4 w-4" aria-hidden="true" />
-            Back to Programs
-          </Link>
-        </Button>
+        <div className="mb-6 flex flex-wrap items-center gap-x-4 gap-y-2">
+          <Breadcrumbs
+            items={[
+              { label: "Home", href: "/" },
+              { label: "Programs", href: "/programs" },
+              { label: "Meknes Neonatal Training Mission" },
+            ]}
+          />
+        </div>
 
         {/* Hero */}
         <section

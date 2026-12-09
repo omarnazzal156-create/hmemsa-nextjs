@@ -6,6 +6,7 @@ import { VideoTestimonials } from "@/components/impact/video-testimonials";
 import { BeforeAfter } from "@/components/impact/before-after";
 import { ImpactMetrics } from "@/components/impact/impact-metrics";
 import { Reports } from "@/components/impact/reports";
+import { Breadcrumbs } from "@/components/breadcrumbs";
 
 export const metadata = {
   title: "Our Impact | Hmemsa",
@@ -16,6 +17,11 @@ export const metadata = {
 export default function ImpactPage() {
   return (
     <main>
+      <div className="container pt-6">
+        <Breadcrumbs
+          items={[{ label: "Home", href: "/" }, { label: "Impact" }]}
+        />
+      </div>
       <ImpactHero />
       <ImpactMetrics />
       <ImpactGallery />

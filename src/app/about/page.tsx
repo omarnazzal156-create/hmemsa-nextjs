@@ -2,6 +2,7 @@ export const dynamic = "force-dynamic";
 
 import { AboutHero } from "@/components/about/about-hero";
 import { AnnualReports } from "@/components/about/annual-reports";
+import { Breadcrumbs } from "@/components/breadcrumbs";
 
 export const metadata = {
   title: "About Us | Hmemsa",
@@ -12,6 +13,11 @@ export const metadata = {
 export default function AboutPage() {
   return (
     <main>
+      <div className="container pt-6">
+        <Breadcrumbs
+          items={[{ label: "Home", href: "/" }, { label: "About" }]}
+        />
+      </div>
       <AboutHero />
       {/* <Timeline /> */}
       {/* <TeamGrid /> */}

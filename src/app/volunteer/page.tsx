@@ -9,6 +9,7 @@ export default function VolunteerPage() {
       <PageHeader
         title="Volunteer With Us"
         description="Join our mission to improve education and healthcare for Moroccan children. Your time and skills can make a real difference."
+        breadcrumb={[{ label: "Home", href: "/" }, { label: "Volunteer" }]}
       />
       <div className="content-wrapper py-12">
         <VolunteerForm />
