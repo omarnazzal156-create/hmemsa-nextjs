@@ -3,7 +3,6 @@
 import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
 import Link from "next/link";
-import { useDonationModal } from "@/hooks/use-donation-modal";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Autoplay, Pagination, Navigation } from "swiper/modules";
 
@@ -85,13 +84,11 @@ const slides: Slide[] = [
 ];
 
 export function Hero() {
-  const { onOpen } = useDonationModal();
-
   const renderButtons = (buttons?: ButtonConfig[]) => {
     if (!buttons || buttons.length === 0) {
       return (
-        <Button size="lg" onClick={onOpen}>
-          Make a Difference
+        <Button size="lg" asChild>
+          <Link href="/donate">Make a Difference</Link>
         </Button>
       );
     }
@@ -99,13 +96,8 @@ export function Hero() {
     return buttons.map((button, index) => {
       if (button.action.type === "donation") {
         return (
-          <Button
-            key={index}
-            size="lg"
-            variant={button.variant}
-            onClick={onOpen}
-          >
-            {button.text}
+          <Button key={index} size="lg" variant={button.variant} asChild>
+            <Link href="/donate">{button.text}</Link>
           </Button>
         );
       }
