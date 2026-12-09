@@ -1,4 +1,5 @@
 import { Hero } from "@/components/home/hero";
+import { MissionVideoSection } from "@/components/home/mission-video-section";
 import { ImpactCounter } from "@/components/home/impact-counter";
 import { FeaturedInitiatives } from "@/components/home/featured-initiatives";
 import { PartnerLogos } from "@/components/home/partner-logos";
@@ -8,6 +9,7 @@ export default function Home() {
   return (
     <>
       <Hero />
+      <MissionVideoSection />
       <ImpactCounter />
       <FeaturedInitiatives />
       {/* <NewsGrid /> */}

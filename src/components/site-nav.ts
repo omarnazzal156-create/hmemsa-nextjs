@@ -37,7 +37,32 @@ export const primaryNav: SiteNavItem[] = [
     ],
   },
   { name: "Impact", href: "/impact" },
-  { name: "About", href: "/about" },
+  {
+    name: "About",
+    href: "/about",
+    children: [
+      {
+        name: "Our Story",
+        href: "/about#our-story",
+        description: "Who HMEMSA is and how it began",
+      },
+      {
+        name: "Our Mission",
+        href: "/about#our-mission",
+        description: "What we work to do",
+      },
+      {
+        name: "Our Vision",
+        href: "/about#our-vision",
+        description: "The future we work toward",
+      },
+      {
+        name: "Reports",
+        href: "/about#reports",
+        description: "Annual impact reports",
+      },
+    ],
+  },
   {
     name: "Get Involved",
     href: "/volunteer",
@@ -66,7 +91,10 @@ export const footerNav: FooterNavColumn[] = [
   {
     heading: "About",
     links: [
-      { name: "About", href: "/about" },
+      { name: "Our Story", href: "/about#our-story" },
+      { name: "Our Mission", href: "/about#our-mission" },
+      { name: "Our Vision", href: "/about#our-vision" },
+      { name: "Reports", href: "/about#reports" },
       { name: "Impact", href: "/impact" },
     ],
   },

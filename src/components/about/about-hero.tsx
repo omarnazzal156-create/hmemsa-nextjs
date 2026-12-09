@@ -12,7 +12,10 @@ export function AboutHero() {
           transition={{ duration: 0.8 }}
           className="max-w-3xl mx-auto text-center"
         >
-          <h1 className="text-4xl font-bold tracking-tight sm:text-5xl mb-6">
+          <h1
+            id="our-story"
+            className="scroll-mt-24 text-4xl font-bold tracking-tight sm:text-5xl mb-6"
+          >
             Our Story
           </h1>
           <p className="text-lg text-muted-foreground">
@@ -26,13 +29,29 @@ export function AboutHero() {
             development for those in need.
           </p>
 
-          <h1 className="text-4xl font-bold tracking-tight sm:text-5xl mb-6">
+          <h2
+            id="our-mission"
+            className="scroll-mt-24 text-4xl font-bold tracking-tight sm:text-5xl mb-6 mt-16"
+          >
             Our Mission
-          </h1>
+          </h2>
           <p className="text-lg text-muted-foreground">
             To contribute to the development of Morocco through services and
             exchange of expertise between Moroccan and American educators,
             professionals and students.
+          </p>
+
+          <h2
+            id="our-vision"
+            className="scroll-mt-24 text-4xl font-bold tracking-tight sm:text-5xl mb-6 mt-16"
+          >
+            Our Vision
+          </h2>
+          <p className="text-lg text-muted-foreground">
+            A Morocco where every child has access to quality education and
+            healthcare — and where Moroccan professionals at home and abroad
+            work together so that knowledge, skills, and opportunity reach
+            every community.
           </p>
         </motion.div>
       </div>
