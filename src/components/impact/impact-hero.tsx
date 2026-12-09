@@ -23,7 +23,7 @@ export function ImpactHero() {
           <h1 className="text-center text-4xl md:text-5xl font-bold mb-6">
             Making a Lasting Impact
           </h1>
-          <p className="text-justify text-lg md:text-xl leading-relaxed text-white/90 mb-8">
+          <p className="text-justify hyphens-auto text-lg md:text-xl leading-relaxed text-white/90 mb-8">
             Through education and healthcare initiatives, we&apos;re transforming lives
             and building a brighter future for Morocco&apos;s children.
           </p>

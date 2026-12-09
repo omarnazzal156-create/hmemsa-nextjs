@@ -74,7 +74,7 @@ export function AnnualReports() {
                 <CardContent className="p-6">
                   <div className="text-2xl font-bold mb-2">{report.year}</div>
                   <h3 className="text-xl font-semibold mb-2">{report.title}</h3>
-                  <p className="text-justify leading-relaxed text-muted-foreground mb-4">
+                  <p className="text-justify hyphens-auto leading-relaxed text-muted-foreground mb-4">
                     {report.description}
                   </p>
                   <div className="flex items-center justify-between">

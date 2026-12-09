@@ -37,7 +37,7 @@ export function BeforeAfter() {
                   </h3>
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-4 items-center">
                     <div>
-                      <p className="text-justify mb-2 leading-relaxed text-muted-foreground">
+                      <p className="text-justify hyphens-auto mb-2 leading-relaxed text-muted-foreground">
                         Before
                       </p>
                       <Image
@@ -49,7 +49,7 @@ export function BeforeAfter() {
                       />
                     </div>
                     <div>
-                      <p className="text-justify mb-2 leading-relaxed text-muted-foreground">
+                      <p className="text-justify hyphens-auto mb-2 leading-relaxed text-muted-foreground">
                         After
                       </p>
                       <Image

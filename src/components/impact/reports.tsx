@@ -42,7 +42,7 @@ export function Reports() {
               <Card>
                 <CardContent className="p-6">
                   <h3 className="text-xl font-semibold mb-2">{report.title}</h3>
-                  <p className="text-justify leading-relaxed text-muted-foreground mb-4">
+                  <p className="text-justify hyphens-auto leading-relaxed text-muted-foreground mb-4">
                     {report.description}
                   </p>
                   <div className="flex items-center justify-between">

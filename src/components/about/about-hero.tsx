@@ -18,7 +18,7 @@ export function AboutHero() {
           >
             Story
           </h1>
-          <p className="text-justify text-lg leading-relaxed text-muted-foreground">
+          <p className="text-justify hyphens-auto text-lg leading-relaxed text-muted-foreground">
             Home of Moroccan Educators & Students in America (HMEMSA) is a
             registered 501(c)(3) non-profit organization dedicated to fostering
             the development and enrichment of vulnerable communities in Morocco
@@ -35,7 +35,7 @@ export function AboutHero() {
           >
             Mission
           </h2>
-          <p className="text-justify text-lg leading-relaxed text-muted-foreground">
+          <p className="text-justify hyphens-auto text-lg leading-relaxed text-muted-foreground">
             To contribute to the development of Morocco through services and
             exchange of expertise between Moroccan and American educators,
             professionals and students.
@@ -47,7 +47,7 @@ export function AboutHero() {
           >
             Vision
           </h2>
-          <p className="text-justify text-lg leading-relaxed text-muted-foreground">
+          <p className="text-justify hyphens-auto text-lg leading-relaxed text-muted-foreground">
             A Morocco where every child has access to quality education and
             healthcare — and where Moroccan professionals at home and abroad
             work together so that knowledge, skills, and opportunity reach
