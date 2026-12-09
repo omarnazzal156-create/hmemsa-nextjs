@@ -20,15 +20,10 @@ export interface SiteNavItem {
 
 export const primaryNav: SiteNavItem[] = [
   { name: "Home", href: "/" },
-  {
-    name: "About",
-    href: "/about",
-    children: [
-      { name: "Our Story", href: "/about#our-story" },
-      { name: "Our Mission", href: "/about#our-mission" },
-      { name: "Our Vision", href: "/about#our-vision" },
-    ],
-  },
+  { name: "Our Story", href: "/about#our-story" },
+  { name: "Our Mission", href: "/about#our-mission" },
+  { name: "Our Vision", href: "/about#our-vision" },
+  { name: "Impact", href: "/impact" },
   {
     name: "Programs/Missions",
     href: "/programs",
@@ -42,7 +37,6 @@ export const primaryNav: SiteNavItem[] = [
       { name: "Nutrition & Wellness", href: "/programs#nutrition-support" },
     ],
   },
-  { name: "Impact", href: "/impact" },
   {
     name: "Reports",
     href: "/about#reports",
