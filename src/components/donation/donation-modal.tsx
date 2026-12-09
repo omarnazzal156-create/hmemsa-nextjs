@@ -22,30 +22,10 @@ import {
 } from "@/components/ui/select";
 import { cn } from "@/lib/utils";
 import { Loader2 } from "lucide-react";
-
-const MOCK_PROJECTS = [
-  {
-    id: "1",
-    name: "Education Access",
-    description: "Support educational resources for underprivileged",
-    targetAmount: 50000,
-    raisedAmount: 25000,
-  },
-  {
-    id: "2",
-    name: "Healthcare Initiative",
-    description: "Provide medical care in remote areas",
-    targetAmount: 75000,
-    raisedAmount: 45000,
-  },
-  {
-    id: "3",
-    name: "Clean Water Project",
-    description: "Build wells and water purification systems",
-    targetAmount: 30000,
-    raisedAmount: 15000,
-  },
-] as const;
+import {
+  DONATION_PROJECTS,
+  MEKNES_LAUNCHGOOD_URL,
+} from "@/components/donation/projects";
 
 const PRESET_AMOUNTS = ["25", "50", "100", "250"] as const;
 
@@ -110,7 +90,8 @@ export function DonationModal({ isOpen, onClose }: DonationModalProps) {
           amount: parseFloat(values.amount),
           currency: "USD",
           frequency: values.frequency,
-          project: MOCK_PROJECTS.find((p) => p.id === values.project)?.name,
+          project: DONATION_PROJECTS.find((p) => p.id === values.project)
+            ?.name,
           name: values.name,
           email: values.email,
           message: values.message,
@@ -147,7 +128,19 @@ export function DonationModal({ isOpen, onClose }: DonationModalProps) {
 
         {error && (
           <div className="bg-destructive/15 text-destructive px-4 py-2 rounded-md mb-4">
-            {error}
+            <p>{error}</p>
+            <p className="mt-1 text-sm">
+              You can also give to the Meknes mission on{" "}
+              <a
+                href={MEKNES_LAUNCHGOOD_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-medium underline underline-offset-4"
+              >
+                LaunchGood
+              </a>
+              .
+            </p>
           </div>
         )}
 
@@ -167,7 +160,7 @@ export function DonationModal({ isOpen, onClose }: DonationModalProps) {
                       </SelectTrigger>
                     </FormControl>
                     <SelectContent>
-                      {MOCK_PROJECTS.map((project) => (
+                      {DONATION_PROJECTS.map((project) => (
                         <SelectItem
                           key={project.id}
                           value={project.id}
@@ -352,6 +345,19 @@ export function DonationModal({ isOpen, onClose }: DonationModalProps) {
                 Please wait while we redirect you to our secure payment page...
               </p>
             )}
+
+            <p className="text-sm text-muted-foreground text-center">
+              Giving to the Meknes mission? You can also donate on{" "}
+              <a
+                href={MEKNES_LAUNCHGOOD_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-medium text-primary underline-offset-4 hover:underline"
+              >
+                LaunchGood
+              </a>
+              .
+            </p>
           </form>
         </Form>
       </DialogContent>

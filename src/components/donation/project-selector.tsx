@@ -13,33 +13,7 @@ import {
   SelectTrigger,
   SelectValue,
 } from "@/components/ui/select";
-
-const projects = [
-  {
-    value: "education",
-    label: "Education Programs",
-    description:
-      "Support quality education through modern learning facilities, teacher training, and educational resources.",
-  },
-  {
-    value: "healthcare",
-    label: "Healthcare Initiatives",
-    description:
-      "Provide essential medical care, preventive services, and health education to children in need.",
-  },
-  {
-    value: "nutrition",
-    label: "Nutrition Support",
-    description:
-      "Ensure children receive proper nutrition through meal programs and dietary education.",
-  },
-  {
-    value: "general",
-    label: "General Fund",
-    description:
-      "Support all our programs and allow us to allocate funds where they're needed most.",
-  },
-];
+import { DONATION_PROJECTS } from "@/components/donation/projects";
 
 type ProjectSelectorProps = Record<string, never>;
 
@@ -54,10 +28,10 @@ export function ProjectSelector({}: ProjectSelectorProps) {
           </SelectTrigger>
         </FormControl>
         <SelectContent>
-          {projects.map((project) => (
-            <SelectItem key={project.value} value={project.value}>
+          {DONATION_PROJECTS.map((project) => (
+            <SelectItem key={project.id} value={project.id}>
               <div className="flex flex-col">
-                <span className="font-medium">{project.label}</span>
+                <span className="font-medium">{project.name}</span>
                 <span className="text-sm text-muted-foreground">
                   {project.description}
                 </span>

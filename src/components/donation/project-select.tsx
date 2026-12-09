@@ -13,30 +13,7 @@ import {
   SelectTrigger,
   SelectValue,
 } from "@/components/ui/select";
-
-const projects = [
-  {
-    id: "education",
-    name: "Education Access",
-    description:
-      "Provide educational resources and support to rural communities",
-  },
-  {
-    id: "healthcare",
-    name: "Healthcare Initiative",
-    description: "Improve access to medical care in underserved areas",
-  },
-  {
-    id: "nutrition",
-    name: "Child Nutrition",
-    description: "Support healthy meal programs for school children",
-  },
-  {
-    id: "infrastructure",
-    name: "School Infrastructure",
-    description: "Build and renovate educational facilities",
-  },
-];
+import { DONATION_PROJECTS } from "@/components/donation/projects";
 
 interface ProjectSelectProps {
   value: string;
@@ -53,7 +30,7 @@ export function ProjectSelect({ value, onChange }: ProjectSelectProps) {
             <SelectValue placeholder="Choose a project to support" />
           </SelectTrigger>
           <SelectContent>
-            {projects.map((project) => (
+            {DONATION_PROJECTS.map((project) => (
               <SelectItem key={project.id} value={project.id}>
                 <div className="flex flex-col gap-1">
                   <div className="font-medium">{project.name}</div>
