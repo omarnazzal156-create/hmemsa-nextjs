@@ -32,14 +32,17 @@ export async function POST(request: Request) {
       ? `Donation for ${project}`
       : "General Donation";
 
-    // Safely determine the base URL
+    // Safely determine the base URL. Prefer the canonical production
+    // domain so donors return to hmemsa.org, not a vercel.app URL.
     let baseUrl: string;
-    if (process.env.NEXT_PUBLIC_VERCEL_URL) {
-      baseUrl = `https://${process.env.NEXT_PUBLIC_VERCEL_URL}`;
+    if (process.env.NEXT_PUBLIC_SITE_URL) {
+      baseUrl = process.env.NEXT_PUBLIC_SITE_URL;
+    } else if (process.env.VERCEL_PROJECT_PRODUCTION_URL) {
+      baseUrl = `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`;
     } else if (process.env.VERCEL_URL) {
       baseUrl = `https://${process.env.VERCEL_URL}`;
     } else {
-      baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000";
+      baseUrl = "http://localhost:3000";
     }
     // Base checkout session configuration
     const baseSessionConfig = {

@@ -2,15 +2,41 @@ export const dynamic = "force-dynamic";
 
 import { headers } from "next/headers";
 import Link from "next/link";
+import { getStripe } from "@/lib/utils/stripe-server";
 import { Button } from "@/components/ui/button";
 import { Home, FileText } from "lucide-react";
 
-export default async function SuccessPage() {
+export default async function SuccessPage({
+  searchParams,
+}: {
+  searchParams: Promise<{ session_id?: string }>;
+}) {
   // Get the origin for dynamic URL construction
   const headersList = await headers();
   const domain = headersList.get("host") || "";
   const protocol = process.env.NODE_ENV === "development" ? "http" : "https";
   const origin = `${protocol}://${domain}`;
+
+  // Link "View Receipt" to the donor's actual Stripe receipt when the
+  // checkout session id is present; hide the button otherwise.
+  let receiptUrl: string | null = null;
+  const { session_id: sessionId } = await searchParams;
+  if (sessionId) {
+    try {
+      const session = await getStripe().checkout.sessions.retrieve(sessionId, {
+        expand: ["payment_intent.latest_charge"],
+      });
+      const paymentIntent = session.payment_intent;
+      if (paymentIntent && typeof paymentIntent !== "string") {
+        const charge = paymentIntent.latest_charge;
+        if (charge && typeof charge !== "string") {
+          receiptUrl = charge.receipt_url;
+        }
+      }
+    } catch {
+      receiptUrl = null;
+    }
+  }
 
   return (
     <div className="min-h-[80vh] flex items-center justify-center bg-background">
@@ -34,12 +60,14 @@ export default async function SuccessPage() {
                 Back to Home
               </Link>
             </Button>
-            <Button asChild variant="outline" size="lg">
-              <Link href={new URL("/dashboard", origin).toString()}>
-                <FileText className="mr-2 h-5 w-5" />
-                View Receipt
-              </Link>
-            </Button>
+            {receiptUrl && (
+              <Button asChild variant="outline" size="lg">
+                <a href={receiptUrl} target="_blank" rel="noopener noreferrer">
+                  <FileText className="mr-2 h-5 w-5" />
+                  View Receipt
+                </a>
+              </Button>
+            )}
           </div>
 
           <div className="mt-8 text-center">
