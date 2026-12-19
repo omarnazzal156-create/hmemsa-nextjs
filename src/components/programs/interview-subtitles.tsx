@@ -1,6 +1,3 @@
-"use client";
-
-import { useEffect, useRef, useState } from "react";
 
 // Fatiha interview subtitles (English + Arabic), prepared Dec 19, 2026.
 // YouTube does not allow attaching captions to another channel's video,
@@ -280,36 +277,13 @@ const menuLinks: [string, string, string][] = [
 ];
 
 export function InterviewSubtitles() {
-  const anchorRef = useRef<HTMLDivElement>(null);
-  const [pinned, setPinned] = useState(false);
-
-  // Keep the PKU menu visible for the whole page: once the sidebar's
-  // natural spot scrolls up to the header line, pin it in place so it
-  // stays on screen all the way down (including past the page end).
-  useEffect(() => {
-    const onScroll = () => {
-      const anchor = anchorRef.current;
-      if (!anchor) return;
-      setPinned(anchor.getBoundingClientRect().top <= 80);
-    };
-    onScroll();
-    window.addEventListener("scroll", onScroll, { passive: true });
-    window.addEventListener("resize", onScroll);
-    return () => {
-      window.removeEventListener("scroll", onScroll);
-      window.removeEventListener("resize", onScroll);
-    };
-  }, []);
-
+  // Keep the PKU menu visible while scrolling the PKU content: the
+  // sidebar sticks under the header for the full height of the PKU
+  // column, then rests at the end of the PKU content so it never
+  // covers the site footer.
   return (
-    <div ref={anchorRef} className="relative">
-    <div
-      className={
-        pinned
-          ? "space-y-4 fixed top-20 z-40 max-h-[calc(100vh-6rem)] w-[118px] overflow-y-auto pr-1 left-[max(1rem,calc((100vw_-_80rem)/2_+_1rem))] sm:left-[max(1.5rem,calc((100vw_-_80rem)/2_+_1.5rem))] lg:top-24 lg:w-[300px] lg:left-[max(2rem,calc((100vw_-_80rem)/2_+_2rem))]"
-          : "space-y-4 max-h-[calc(100vh-6rem)] overflow-y-auto pr-1"
-      }
-    >
+    <div className="relative self-stretch">
+    <div className="sticky top-20 space-y-4 max-h-[calc(100vh-6rem)] overflow-y-auto pr-1 lg:top-24">
       <nav
         aria-label="PKU menu"
         className="overflow-hidden rounded-2xl bg-[#1B4F72] shadow-2xl ring-1 ring-[#87CEEB]"
