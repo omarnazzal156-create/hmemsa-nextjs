@@ -67,7 +67,7 @@ export default function PkuPage() {
         <h1 className="mx-auto mt-3 max-w-3xl text-4xl font-extrabold tracking-tight text-[#1B4F72] sm:text-5xl">
           PKU — Phenylketonuria
         </h1>
-        <p className="mt-5 text-lg text-muted-foreground">
+        <p className="mx-auto mt-5 max-w-2xl text-justify text-lg text-muted-foreground">
           Phenylketonuria (PKU) is a rare inherited condition in which the
           body cannot properly break down phenylalanine, a building block of
           protein. When PKU is found early and treated every day, children
@@ -155,7 +155,7 @@ export default function PkuPage() {
         >
           Strong, Independent, Serving Others
         </h2>
-        <p className="mt-4 text-center text-muted-foreground">
+        <p className="mx-auto mt-4 max-w-2xl text-justify text-muted-foreground">
           Fatiha&apos;s story: a mother whose daughter was saved by a
           newborn heel-prick test in America, and who now fights for the
           same simple test for every newborn in Morocco. Captions are
@@ -219,7 +219,7 @@ export default function PkuPage() {
         >
           Fatiha&apos;s full interview (18 minutes)
         </h2>
-        <p className="mt-4 text-center text-muted-foreground">
+        <p className="mx-auto mt-4 max-w-2xl text-justify text-muted-foreground">
           In her own words on Lalla Fatema TV: the diagnosis, the formula
           that is medicine, the children who began to walk, and the
           20-dirham test that can save a child&apos;s future. English and
@@ -879,7 +879,7 @@ export default function PkuPage() {
         <h2 id="pku-social-heading" className="text-center text-3xl font-bold text-[#1B4F72]">
           Social Media
         </h2>
-        <p className="mx-auto mt-3 max-w-2xl text-center text-muted-foreground">
+        <p className="mx-auto mt-3 max-w-2xl text-justify text-muted-foreground">
           PKU stories, conference coverage, and family updates from our
           partner SOS PKU Maroc.
         </p>
@@ -929,7 +929,7 @@ export default function PkuPage() {
           Contact
         </h2>
 
-        <p className="mx-auto mt-3 max-w-2xl text-muted-foreground">
+        <p className="mx-auto mt-3 max-w-2xl text-justify text-muted-foreground">
           Questions about PKU support, screening, or partnering with HMEMSA?
           Contact us directly.
         </p>
