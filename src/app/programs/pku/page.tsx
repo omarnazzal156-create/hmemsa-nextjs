@@ -183,7 +183,7 @@ export default function PkuPage() {
           available in English, Arabic, French, Spanish, and Urdu — use
           the CC button on the player.
         <div className="mt-4 rounded-2xl bg-[#1B4F72] p-5 text-white shadow-2xl ring-1 ring-[#87CEEB]">
-          <p className="text-sm leading-relaxed">Fatiha's story in two minutes: her daughter was saved by the newborn test in America, and she now fights for the same simple test for every newborn in Morocco — so children can be strong, independent, and of service to others.</p><p className="mt-2 text-sm text-white/85" dir="rtl" lang="ar">قصة فتيحة في دقيقتين: ابنتها نجا بفضل فحص المواليد في أمريكا، وهي الآن تناضل من أجل الفحص البسيط نفسه لكل مولود في المغرب — ليكون الأطفال أقوياء ومستقلين ويخدمون غيرهم.</p>
+          <p className="text-sm leading-relaxed">Fatiha's story in two minutes: her daughter was saved by the newborn test in America, and she now fights for the same simple test for every newborn in Morocco — so children can be strong, independent, and of service to others.</p><p className="mt-2 text-sm text-white/85" dir="rtl" lang="ar">قصة فتيحة في دقيقتين: ابنتها نجت بفضل فحص المواليد في أمريكا، وهي الآن تناضل من أجل الفحص البسيط نفسه لكل مولود في المغرب — ليكون الأطفال أقوياء ومستقلين ويخدمون غيرهم.</p>
         </div>
         </p>
         <p className="mx-auto mt-3 max-w-2xl text-justify text-muted-foreground" dir="rtl" lang="ar">

@@ -64,7 +64,7 @@ export default function PkuArabicPage() {
         </div>
         <div className="mt-4 rounded-2xl bg-[#1B4F72] p-5 text-white shadow-2xl ring-1 ring-[#87CEEB]">
           <p className="text-sm leading-relaxed">
-            قصة فتيحة في دقيقتين: ابنتها نجا بفضل فحص المواليد في أمريكا،
+            قصة فتيحة في دقيقتين: ابنتها نجت بفضل فحص المواليد في أمريكا،
             وهي الآن تناضل من أجل الفحص البسيط نفسه لكل مولود في المغرب —
             ليكون الأطفال أقوياء ومستقلين ويخدمون غيرهم.
           </p>
