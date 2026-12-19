@@ -108,9 +108,9 @@ export default function PkuArabicPage() {
             <summary className="flex cursor-pointer list-none items-start justify-between gap-3">
               <span className="min-w-0 flex-1">
                 <span className="block text-lg font-extrabold leading-snug text-[#1B4F72]">هل يمكن للطفل المصاب بـ PKU أن يرضع من أمه؟</span>
-                <span className="mt-1 block truncate text-sm text-muted-foreground group-open:hidden">نعم.</span>
+                <span className="mt-1 block truncate text-sm text-muted-foreground group-open:hidden">نعم. يمكن للأطفال المصابين بـ PKU الرضاعة الطبيعية بأمان مع تركيبة طبية خالية من الفينيل ألانين ومتابعة دقيقة…</span>
               </span>
-              <span aria-hidden="true" className="mt-1 shrink-0 rounded-full bg-[#1B4F72] px-2.5 py-1 text-xs font-bold text-white group-open:rotate-180">▾</span>
+              <span aria-hidden="true" className="mt-1 shrink-0 rounded-full bg-[#1B4F72] px-3 py-1.5 text-xs font-bold text-white"><span className="group-open:hidden">اقرأ المزيد</span><span className="hidden group-open:inline">إظهار أقل</span></span>
             </summary>
             <p className="mt-3 text-base leading-relaxed text-muted-foreground">نعم. يمكن للأطفال المصابين بـ PKU الرضاعة الطبيعية بأمان مع تركيبة طبية خالية من الفينيل ألانين ومتابعة دقيقة لمستويات الفينيل ألانين في الدم. حليب الأم يحتوي على الفينيل ألانين، لذلك تُخطَّط الكمية مع الفريق الطبي المختص — وغالبًا تُعطى كمية محسوبة من التركيبة الخالية من الفينيل ألانين ضمن تغذية اليوم — وتُفحص مستويات الدم باستمرار لإبقائها ضمن النطاق المستهدف، وهو عادةً 120–360 ميكرومول/لتر في الطفولة. لا ينبغي للأم إيقاف الرضاعة أو تقدير الكميات بنفسها؛ الطبيب وأخصائي التغذية يحددان التوازن المناسب لكل طفل.</p>
           </details>
@@ -118,9 +118,9 @@ export default function PkuArabicPage() {
             <summary className="flex cursor-pointer list-none items-start justify-between gap-3">
               <span className="min-w-0 flex-1">
                 <span className="block text-lg font-extrabold leading-snug text-[#1B4F72]">ما الأطعمة الغنية بالفينيل ألانين؟</span>
-                <span className="mt-1 block truncate text-sm text-muted-foreground group-open:hidden">الفينيل ألانين جزء من البروتين، لذلك الأطعمة الغنية بالبروتين هي الأعلى فيه: اللحوم والدواجن والأسماك والمأكولات البحرية والبيض والحليب والجبن والزبادي والصويا والتوفو والفاصوليا والعدس والبازلاء والمكسرات والبذور وزبدة الفول السوداني.</span>
+                <span className="mt-1 block truncate text-sm text-muted-foreground group-open:hidden">الفينيل ألانين جزء من البروتين، لذلك الأطعمة الغنية بالبروتين هي الأعلى فيه: اللحوم والدواجن والأسماك…</span>
               </span>
-              <span aria-hidden="true" className="mt-1 shrink-0 rounded-full bg-[#1B4F72] px-2.5 py-1 text-xs font-bold text-white group-open:rotate-180">▾</span>
+              <span aria-hidden="true" className="mt-1 shrink-0 rounded-full bg-[#1B4F72] px-3 py-1.5 text-xs font-bold text-white"><span className="group-open:hidden">اقرأ المزيد</span><span className="hidden group-open:inline">إظهار أقل</span></span>
             </summary>
             <p className="mt-3 text-base leading-relaxed text-muted-foreground">الفينيل ألانين جزء من البروتين، لذلك الأطعمة الغنية بالبروتين هي الأعلى فيه: اللحوم والدواجن والأسماك والمأكولات البحرية والبيض والحليب والجبن والزبادي والصويا والتوفو والفاصوليا والعدس والبازلاء والمكسرات والبذور وزبدة الفول السوداني. الخبز والمعكرونة والأرز والحبوب العادية تحتوي أيضًا على الفينيل ألانين وتُحسب كمياتها. أما مُحلّي الأسبارتام — الموجود في المشروبات الغازية الدايت والعلكة الخالية من السكر وبعض الأدوية والفيتامينات — فيتحلل إلى فينيل ألانين ويجب تجنبه، لذلك قراءة الملصقات مهمة. المصابون بـ PKU ما زالوا يحتاجون كمية صغيرة محسوبة من الفينيل ألانين للنمو؛ والكمية الآمنة تختلف من شخص لآخر ويحددها الطبيب وأخصائي التغذية. كثير من الفواكه والخضروات، والأطعمة الخاصة قليلة البروتين، يمكن أن تدخل في الخطة، غالبًا بكميات محسوبة.</p>
           </details>
@@ -128,9 +128,9 @@ export default function PkuArabicPage() {
             <summary className="flex cursor-pointer list-none items-start justify-between gap-3">
               <span className="min-w-0 flex-1">
                 <span className="block text-lg font-extrabold leading-snug text-[#1B4F72]">هل يمكن إزالة الفينيل ألانين من الطعام أو الحليب في المنزل؟</span>
-                <span className="mt-1 block truncate text-sm text-muted-foreground group-open:hidden">لا.</span>
+                <span className="mt-1 block truncate text-sm text-muted-foreground group-open:hidden">لا. الفينيل ألانين جزء من البروتين نفسه، لذلك الغسل أو النقع أو السلق أو التصفية في المنزل لا يمكن أن تزيله…</span>
               </span>
-              <span aria-hidden="true" className="mt-1 shrink-0 rounded-full bg-[#1B4F72] px-2.5 py-1 text-xs font-bold text-white group-open:rotate-180">▾</span>
+              <span aria-hidden="true" className="mt-1 shrink-0 rounded-full bg-[#1B4F72] px-3 py-1.5 text-xs font-bold text-white"><span className="group-open:hidden">اقرأ المزيد</span><span className="hidden group-open:inline">إظهار أقل</span></span>
             </summary>
             <p className="mt-3 text-base leading-relaxed text-muted-foreground">لا. الفينيل ألانين جزء من البروتين نفسه، لذلك الغسل أو النقع أو السلق أو التصفية في المنزل لا يمكن أن تزيله بطريقة موثوقة. التركيبة الخالية من الفينيل ألانين تُصنع في المصانع بطرق مخبرية — يُفكَّك البروتين ويُصفّى الفينيل ألانين منه في ظروف مضبوطة، أو تُبنى التركيبة من أحماض أمينية بدون فينيل ألانين من الأساس. سلق بعض الخضروات في ماء كثير قد يقلل الفينيل ألانين فيها قليلًا، لكن الكمية المتبقية غير متوقعة، ولا يجعل اللحم أو الحليب أو البيض أو الحليب العادي آمنًا أبدًا. يُدار الفينيل ألانين باختيار الأطعمة وحساب كمياتها مع التركيبة الطبية — وليس بمحاولة إزالته في المنزل. فحص الدم هو الدليل الوحيد على كمية الفينيل ألانين التي وصلت إلى الطفل فعلًا.</p>
           </details>
@@ -138,9 +138,9 @@ export default function PkuArabicPage() {
             <summary className="flex cursor-pointer list-none items-start justify-between gap-3">
               <span className="min-w-0 flex-1">
                 <span className="block text-lg font-extrabold leading-snug text-[#1B4F72]">هل تناول الفحم المنشط يزيل الفينيل ألانين؟</span>
-                <span className="mt-1 block truncate text-sm text-muted-foreground group-open:hidden">لا.</span>
+                <span className="mt-1 block truncate text-sm text-muted-foreground group-open:hidden">لا. تناول الفحم المنشط عن طريق الفم لا يزيل الفينيل ألانين من الجسم وليس علاجًا لـ PKU. ظهر الفحم في تاريخ…</span>
               </span>
-              <span aria-hidden="true" className="mt-1 shrink-0 rounded-full bg-[#1B4F72] px-2.5 py-1 text-xs font-bold text-white group-open:rotate-180">▾</span>
+              <span aria-hidden="true" className="mt-1 shrink-0 rounded-full bg-[#1B4F72] px-3 py-1.5 text-xs font-bold text-white"><span className="group-open:hidden">اقرأ المزيد</span><span className="hidden group-open:inline">إظهار أقل</span></span>
             </summary>
             <p className="mt-3 text-base leading-relaxed text-muted-foreground">لا. تناول الفحم المنشط عن طريق الفم لا يزيل الفينيل ألانين من الجسم وليس علاجًا لـ PKU. ظهر الفحم في تاريخ تركيبة PKU لأن العلماء مرّروا بروتين الحليب المفكك عبر مرشحات فحم في المختبر لاستخراج الفينيل ألانين قبل صنع التركيبة — الطفل لم يتناول الفحم أبدًا. أما تناوله بالفم فيمكن أن يمتص بعض المواد في المعدة، لكن الفينيل ألانين يُمتص بسرعة أثناء الهضم الطبيعي ولا يستطيع الفحم سحبه من الدم. كما يمكن أن يرتبط بالأدوية والعناصر الغذائية، بما فيها عناصر التركيبة الطبية، ويسبب الإمساك. لذلك لا يُعطى الفحم المنشط لطفل مصاب بـ PKU لهذا الغرض.</p>
           </details>
@@ -148,9 +148,9 @@ export default function PkuArabicPage() {
             <summary className="flex cursor-pointer list-none items-start justify-between gap-3">
               <span className="min-w-0 flex-1">
                 <span className="block text-lg font-extrabold leading-snug text-[#1B4F72]">هل فحوصات الدم مكلفة؟</span>
-                <span className="mt-1 block truncate text-sm text-muted-foreground group-open:hidden">فحص الدم نفسه من الأجزاء الأقل تكلفة في رعاية PKU.</span>
+                <span className="mt-1 block truncate text-sm text-muted-foreground group-open:hidden">فحص الدم نفسه من الأجزاء الأقل تكلفة في رعاية PKU. يستخدم قطرات دم قليلة تُجفف على بطاقة وتُرسل إلى المختبر.…</span>
               </span>
-              <span aria-hidden="true" className="mt-1 shrink-0 rounded-full bg-[#1B4F72] px-2.5 py-1 text-xs font-bold text-white group-open:rotate-180">▾</span>
+              <span aria-hidden="true" className="mt-1 shrink-0 rounded-full bg-[#1B4F72] px-3 py-1.5 text-xs font-bold text-white"><span className="group-open:hidden">اقرأ المزيد</span><span className="hidden group-open:inline">إظهار أقل</span></span>
             </summary>
             <p className="mt-3 text-base leading-relaxed text-muted-foreground">فحص الدم نفسه من الأجزاء الأقل تكلفة في رعاية PKU. يستخدم قطرات دم قليلة تُجفف على بطاقة وتُرسل إلى المختبر. تختلف الأسعار حسب البلد: أحد المختبرات الأمريكية يعرض فحص المتابعة بسعر 108.90 دولار عند الدفع الذاتي، مع أن التأمين وبرامج الولايات تغطيه غالبًا، وفحص حديثي الولادة في الهند يكلف حوالي 450 روبية (نحو 5 دولارات). ولأن الأطفال المصابين بـ PKU يحتاجون الفحص كثيرًا — أسبوعيًا في السنة الأولى حسب كثير من الإرشادات — تتراكم التكلفة مع الوقت عندما تدفع العائلة من جيبها. في المغرب لا يوجد بعد برنامج وطني شامل لفحص حديثي الولادة، فالعائلات التي تفحص تفعل ذلك عبر مختبرات خاصة على نفقتها. والتكلفة الأثقل على معظم العائلات هي التركيبة الطبية الخالية من الفينيل ألانين والمتابعة مدى الحياة: علبة الحليب الخاص بـ PKU في المغرب تكلف حوالي 500 درهم (نحو 48 دولارًا) وقد يصعب العثور عليها.</p>
           </details>
@@ -158,9 +158,9 @@ export default function PkuArabicPage() {
             <summary className="flex cursor-pointer list-none items-start justify-between gap-3">
               <span className="min-w-0 flex-1">
                 <span className="block text-lg font-extrabold leading-snug text-[#1B4F72]">في أي عمر يمكن للمصاب بـ PKU أن يأكل بشكل طبيعي؟</span>
-                <span className="mt-1 block truncate text-sm text-muted-foreground group-open:hidden">لا يوجد عمر يصبح عنده PKU الكلاسيكي آمنًا بدون علاج — الحمية قليلة الفينيل ألانين والمتابعة تستمر مدى الحياة.</span>
+                <span className="mt-1 block truncate text-sm text-muted-foreground group-open:hidden">لا يوجد عمر يصبح عنده PKU الكلاسيكي آمنًا بدون علاج — الحمية قليلة الفينيل ألانين والمتابعة تستمر مدى الحياة.…</span>
               </span>
-              <span aria-hidden="true" className="mt-1 shrink-0 rounded-full bg-[#1B4F72] px-2.5 py-1 text-xs font-bold text-white group-open:rotate-180">▾</span>
+              <span aria-hidden="true" className="mt-1 shrink-0 rounded-full bg-[#1B4F72] px-3 py-1.5 text-xs font-bold text-white"><span className="group-open:hidden">اقرأ المزيد</span><span className="hidden group-open:inline">إظهار أقل</span></span>
             </summary>
             <p className="mt-3 text-base leading-relaxed text-muted-foreground">لا يوجد عمر يصبح عنده PKU الكلاسيكي آمنًا بدون علاج — الحمية قليلة الفينيل ألانين والمتابعة تستمر مدى الحياة. الدماغ أكثر حساسية في السنوات الأولى من العمر، لذلك يبدأ العلاج في الأيام الأولى ويكون التحكم أشد في الطفولة (يُحافَظ عادة على فينيل ألانين الدم بين 120–360 ميكرومول/لتر حتى عمر 12 سنة؛ والإرشادات الأوروبية تسمح بـ 120–600 ميكرومول/لتر بعد 12 سنة، بينما الإرشادات الأمريكية تُبقي حد 360 مدى الحياة). ارتفاع الفينيل ألانين عند المراهقين والبالغين ما زال يسبب ضررًا — مشاكل في الانتباه والذاكرة والتخطيط والمزاج والسلوك — بعضها يتحسن عندما تنخفض المستويات، وبعضها قد لا يزول تمامًا. النساء المصابات بـ PKU يجب أن يحافظن على تحكم دقيق قبل الحمل وأثناءه، لأن ارتفاع الفينيل ألانين يؤذي دماغ الجنين وقلبه الناميين حتى لو شعرت الأم أنها بخير. المصابون بأشكال أخف قد يتحملون بروتينًا طبيعيًا أكثر، وبعض الأدوية قد تخفف الحمية لمرضى معينين — لكن دائمًا تحت إشراف مختص مع استمرار فحوصات الدم، وليس بإيقاف العلاج عند عمر معين.</p>
           </details>
@@ -168,9 +168,9 @@ export default function PkuArabicPage() {
             <summary className="flex cursor-pointer list-none items-start justify-between gap-3">
               <span className="min-w-0 flex-1">
                 <span className="block text-lg font-extrabold leading-snug text-[#1B4F72]">هل يمكن الشفاء من PKU؟</span>
-                <span className="mt-1 block truncate text-sm text-muted-foreground group-open:hidden">لا يوجد علاج شافٍ حتى الآن، لكن PKU قابل للعلاج بدرجة كبيرة.</span>
+                <span className="mt-1 block truncate text-sm text-muted-foreground group-open:hidden">لا يوجد علاج شافٍ حتى الآن، لكن PKU قابل للعلاج بدرجة كبيرة. الحمية قليلة الفينيل ألانين مع التركيبة الطبية…</span>
               </span>
-              <span aria-hidden="true" className="mt-1 shrink-0 rounded-full bg-[#1B4F72] px-2.5 py-1 text-xs font-bold text-white group-open:rotate-180">▾</span>
+              <span aria-hidden="true" className="mt-1 shrink-0 rounded-full bg-[#1B4F72] px-3 py-1.5 text-xs font-bold text-white"><span className="group-open:hidden">اقرأ المزيد</span><span className="hidden group-open:inline">إظهار أقل</span></span>
             </summary>
             <p className="mt-3 text-base leading-relaxed text-muted-foreground">لا يوجد علاج شافٍ حتى الآن، لكن PKU قابل للعلاج بدرجة كبيرة. الحمية قليلة الفينيل ألانين مع التركيبة الطبية الخالية منه، إذا بدأت في الأيام الأولى من العمر، تمنع تلف الدماغ الذي كان سيسببه المرض. بعض الأدوية قد تساعد مرضى معينين، والعلاج الجيني ما زال في مرحلة البحث وليس علاجًا متاحًا بعد. بالعلاج المبكر والمنتظم يستطيع المصابون بـ PKU عيش حياة صحية وكاملة.</p>
           </details>
@@ -178,9 +178,9 @@ export default function PkuArabicPage() {
             <summary className="flex cursor-pointer list-none items-start justify-between gap-3">
               <span className="min-w-0 flex-1">
                 <span className="block text-lg font-extrabold leading-snug text-[#1B4F72]">هل أنا سبب إصابة طفلي؟ هل المرض وراثي؟</span>
-                <span className="mt-1 block truncate text-sm text-muted-foreground group-open:hidden">لا أحد من الوالدين يسبب PKU، ولا شيء أكلته الأم أو فعلته أثناء الحمل يسببه.</span>
+                <span className="mt-1 block truncate text-sm text-muted-foreground group-open:hidden">لا أحد من الوالدين يسبب PKU، ولا شيء أكلته الأم أو فعلته أثناء الحمل يسببه. المرض وراثي: يصاب الطفل عندما…</span>
               </span>
-              <span aria-hidden="true" className="mt-1 shrink-0 rounded-full bg-[#1B4F72] px-2.5 py-1 text-xs font-bold text-white group-open:rotate-180">▾</span>
+              <span aria-hidden="true" className="mt-1 shrink-0 rounded-full bg-[#1B4F72] px-3 py-1.5 text-xs font-bold text-white"><span className="group-open:hidden">اقرأ المزيد</span><span className="hidden group-open:inline">إظهار أقل</span></span>
             </summary>
             <p className="mt-3 text-base leading-relaxed text-muted-foreground">لا أحد من الوالدين يسبب PKU، ولا شيء أكلته الأم أو فعلته أثناء الحمل يسببه. المرض وراثي: يصاب الطفل عندما يحمل كلا الوالدين نسخة متغيرة من جين PAH وينقلانها معًا. الحاملون للجين أصحاء ولا يعرفون عادة. عندما يكون الوالدان حاملين، كل طفل لديه احتمال 1 من 4 (25٪) للإصابة، و2 من 4 لأن يكون حاملًا سليمًا، و1 من 4 لأن لا يكون أيًا منهما.</p>
           </details>
@@ -188,9 +188,9 @@ export default function PkuArabicPage() {
             <summary className="flex cursor-pointer list-none items-start justify-between gap-3">
               <span className="min-w-0 flex-1">
                 <span className="block text-lg font-extrabold leading-snug text-[#1B4F72]">هل سيصاب أطفالي الآخرون؟ هل يجب فحصهم؟</span>
-                <span className="mt-1 block truncate text-sm text-muted-foreground group-open:hidden">كل طفل لوالدين حاملين لديه الاحتمال نفسه 1 من 4 مهما حدث مع الإخوة السابقين.</span>
+                <span className="mt-1 block truncate text-sm text-muted-foreground group-open:hidden">كل طفل لوالدين حاملين لديه الاحتمال نفسه 1 من 4 مهما حدث مع الإخوة السابقين. إخوة وأخوات الطفل المصاب يجب…</span>
               </span>
-              <span aria-hidden="true" className="mt-1 shrink-0 rounded-full bg-[#1B4F72] px-2.5 py-1 text-xs font-bold text-white group-open:rotate-180">▾</span>
+              <span aria-hidden="true" className="mt-1 shrink-0 rounded-full bg-[#1B4F72] px-3 py-1.5 text-xs font-bold text-white"><span className="group-open:hidden">اقرأ المزيد</span><span className="hidden group-open:inline">إظهار أقل</span></span>
             </summary>
             <p className="mt-3 text-base leading-relaxed text-muted-foreground">كل طفل لوالدين حاملين لديه الاحتمال نفسه 1 من 4 مهما حدث مع الإخوة السابقين. إخوة وأخوات الطفل المصاب يجب فحصهم — بفحص حديثي الولادة حيث يتوفر، أو بفحص فينيل ألانين الدم — لأن العلاج المبكر لا ينجح إلا إذا اكتُشف المرض مبكرًا. الإخوة الأكبر الذين لم يُفحصوا أبدًا يجب فحصهم أيضًا، لأن PKU غير المعالج قد يختبئ خلف صعوبات في التعلم أو السلوك.</p>
           </details>
@@ -198,9 +198,9 @@ export default function PkuArabicPage() {
             <summary className="flex cursor-pointer list-none items-start justify-between gap-3">
               <span className="min-w-0 flex-1">
                 <span className="block text-lg font-extrabold leading-snug text-[#1B4F72]">إذا عولج مبكرًا، هل سينمو طفلي بشكل طبيعي؟</span>
-                <span className="mt-1 block truncate text-sm text-muted-foreground group-open:hidden">نعم — هذا هو هدف فحص حديثي الولادة والحمية المبكرة.</span>
+                <span className="mt-1 block truncate text-sm text-muted-foreground group-open:hidden">نعم — هذا هو هدف فحص حديثي الولادة والحمية المبكرة. الأطفال الذين يُعالجون من الأيام الأولى ويُحافَظ على…</span>
               </span>
-              <span aria-hidden="true" className="mt-1 shrink-0 rounded-full bg-[#1B4F72] px-2.5 py-1 text-xs font-bold text-white group-open:rotate-180">▾</span>
+              <span aria-hidden="true" className="mt-1 shrink-0 rounded-full bg-[#1B4F72] px-3 py-1.5 text-xs font-bold text-white"><span className="group-open:hidden">اقرأ المزيد</span><span className="hidden group-open:inline">إظهار أقل</span></span>
             </summary>
             <p className="mt-3 text-base leading-relaxed text-muted-foreground">نعم — هذا هو هدف فحص حديثي الولادة والحمية المبكرة. الأطفال الذين يُعالجون من الأيام الأولى ويُحافَظ على فينيل ألانين دمهم ضمن النطاق ينمون ويتعلمون ضمن الطبيعي، ويمكنهم الذهاب إلى مدرسة عادية وممارسة الرياضة وعيش حياة كاملة. التحكم اليومي ما زال مهمًا: المستويات المستقرة تحمي الانتباه والذاكرة والمزاج، والفريق الطبي يتابع النمو والتطور في زيارات منتظمة.</p>
           </details>
@@ -208,9 +208,9 @@ export default function PkuArabicPage() {
             <summary className="flex cursor-pointer list-none items-start justify-between gap-3">
               <span className="min-w-0 flex-1">
                 <span className="block text-lg font-extrabold leading-snug text-[#1B4F72]">ماذا يحدث إذا أكل طفلي طعامًا ممنوعًا مرة واحدة؟</span>
-                <span className="mt-1 block truncate text-sm text-muted-foreground group-open:hidden">خطأ واحد لا يسبب ضررًا دائمًا بحد ذاته.</span>
+                <span className="mt-1 block truncate text-sm text-muted-foreground group-open:hidden">خطأ واحد لا يسبب ضررًا دائمًا بحد ذاته. يرتفع فينيل ألانين الدم لفترة ثم ينخفض من جديد مع عودة الحمية…</span>
               </span>
-              <span aria-hidden="true" className="mt-1 shrink-0 rounded-full bg-[#1B4F72] px-2.5 py-1 text-xs font-bold text-white group-open:rotate-180">▾</span>
+              <span aria-hidden="true" className="mt-1 shrink-0 rounded-full bg-[#1B4F72] px-3 py-1.5 text-xs font-bold text-white"><span className="group-open:hidden">اقرأ المزيد</span><span className="hidden group-open:inline">إظهار أقل</span></span>
             </summary>
             <p className="mt-3 text-base leading-relaxed text-muted-foreground">خطأ واحد لا يسبب ضررًا دائمًا بحد ذاته. يرتفع فينيل ألانين الدم لفترة ثم ينخفض من جديد مع عودة الحمية والتركيبة المعتادة. المهم هو النمط عبر الأسابيع وليس طعامًا واحدًا. سجّلوا ما حدث، وعودوا إلى الخطة المعتادة، وأخبروا أخصائي التغذية عند أقرب تواصل — قد يطلب الفريق فحصًا أقرب. المرض مع الحمى قد يرفع المستويات أيضًا دون طعام ممنوع، لأن الجسم يفكك بروتينه الخاص؛ أثناء المرض استمروا في التركيبة والسوائل وتواصلوا مع الفريق الطبي.</p>
           </details>
@@ -218,9 +218,9 @@ export default function PkuArabicPage() {
             <summary className="flex cursor-pointer list-none items-start justify-between gap-3">
               <span className="min-w-0 flex-1">
                 <span className="block text-lg font-extrabold leading-snug text-[#1B4F72]">لماذا يحتاج طفلي بعض الفينيل ألانين أصلًا؟</span>
-                <span className="mt-1 block truncate text-sm text-muted-foreground group-open:hidden">الفينيل ألانين عنصر أساسي: الجسم لا يستطيع صنعه، وهو لازم لبناء البروتين والنمو.</span>
+                <span className="mt-1 block truncate text-sm text-muted-foreground group-open:hidden">الفينيل ألانين عنصر أساسي: الجسم لا يستطيع صنعه، وهو لازم لبناء البروتين والنمو. قلّته الشديدة ضارة أيضًا —…</span>
               </span>
-              <span aria-hidden="true" className="mt-1 shrink-0 rounded-full bg-[#1B4F72] px-2.5 py-1 text-xs font-bold text-white group-open:rotate-180">▾</span>
+              <span aria-hidden="true" className="mt-1 shrink-0 rounded-full bg-[#1B4F72] px-3 py-1.5 text-xs font-bold text-white"><span className="group-open:hidden">اقرأ المزيد</span><span className="hidden group-open:inline">إظهار أقل</span></span>
             </summary>
             <p className="mt-3 text-base leading-relaxed text-muted-foreground">الفينيل ألانين عنصر أساسي: الجسم لا يستطيع صنعه، وهو لازم لبناء البروتين والنمو. قلّته الشديدة ضارة أيضًا — قد تبطئ النمو وتسبب طفحًا جلديًا وتساقط شعر وضعف تطور. لذلك الحمية محسوبة وليست صفرًا: أخصائي التغذية يحدد كمية البروتين الطبيعي التي تُبقي مستويات الدم ضمن النطاق وتوفر ما يحتاجه النمو، والتركيبة الخالية من الفينيل ألانين توفر بقية البروتين الذي يحتاجه الجسم.</p>
           </details>
@@ -228,9 +228,9 @@ export default function PkuArabicPage() {
             <summary className="flex cursor-pointer list-none items-start justify-between gap-3">
               <span className="min-w-0 flex-1">
                 <span className="block text-lg font-extrabold leading-snug text-[#1B4F72]">ما الأطعمة التي يستطيع طفلي أكلها بحرية؟</span>
-                <span className="mt-1 block truncate text-sm text-muted-foreground group-open:hidden">معظم الفواكه وكثير من الخضروات تحتوي فينيل ألانين قليلًا جدًا ويمكن أكلها بحرية أو بكميات سخية — مثل التفاح والموز والتوت والخوخ والملفوف والجزر والخيار والخس والبصل والطماطم.</span>
+                <span className="mt-1 block truncate text-sm text-muted-foreground group-open:hidden">معظم الفواكه وكثير من الخضروات تحتوي فينيل ألانين قليلًا جدًا ويمكن أكلها بحرية أو بكميات سخية — مثل التفاح…</span>
               </span>
-              <span aria-hidden="true" className="mt-1 shrink-0 rounded-full bg-[#1B4F72] px-2.5 py-1 text-xs font-bold text-white group-open:rotate-180">▾</span>
+              <span aria-hidden="true" className="mt-1 shrink-0 rounded-full bg-[#1B4F72] px-3 py-1.5 text-xs font-bold text-white"><span className="group-open:hidden">اقرأ المزيد</span><span className="hidden group-open:inline">إظهار أقل</span></span>
             </summary>
             <p className="mt-3 text-base leading-relaxed text-muted-foreground">معظم الفواكه وكثير من الخضروات تحتوي فينيل ألانين قليلًا جدًا ويمكن أكلها بحرية أو بكميات سخية — مثل التفاح والموز والتوت والخوخ والملفوف والجزر والخيار والخس والبصل والطماطم. السكريات والزيوت وكثير من المنتجات الخاصة قليلة البروتين (خبز ومعكرونة وخلطات خبز مصنوعة لـ PKU) تناسب أيضًا عندما تؤكد ملصقاتها أنها قليلة الفينيل ألانين. بعض الخضروات والنشويات — البطاطس والذرة والبازلاء والبروكلي والسبانخ والأفوكادو — تحتوي أكثر وتُحسب عادة. أخصائي التغذية يعطي كل عائلة قائمتها الخاصة لأن التحمل يختلف من طفل لآخر.</p>
           </details>
@@ -238,9 +238,9 @@ export default function PkuArabicPage() {
             <summary className="flex cursor-pointer list-none items-start justify-between gap-3">
               <span className="min-w-0 flex-1">
                 <span className="block text-lg font-extrabold leading-snug text-[#1B4F72]">كم مرة تُجرى فحوصات الدم وكيف؟</span>
-                <span className="mt-1 block truncate text-sm text-muted-foreground group-open:hidden">الفحص المعتاد قطرات دم قليلة من وخزة كعب أو إصبع تُجفف على بطاقة خاصة وتُرسل إلى المختبر؛ وتستطيع العائلات تعلم جمعها في المنزل.</span>
+                <span className="mt-1 block truncate text-sm text-muted-foreground group-open:hidden">الفحص المعتاد قطرات دم قليلة من وخزة كعب أو إصبع تُجفف على بطاقة خاصة وتُرسل إلى المختبر؛ وتستطيع العائلات…</span>
               </span>
-              <span aria-hidden="true" className="mt-1 shrink-0 rounded-full bg-[#1B4F72] px-2.5 py-1 text-xs font-bold text-white group-open:rotate-180">▾</span>
+              <span aria-hidden="true" className="mt-1 shrink-0 rounded-full bg-[#1B4F72] px-3 py-1.5 text-xs font-bold text-white"><span className="group-open:hidden">اقرأ المزيد</span><span className="hidden group-open:inline">إظهار أقل</span></span>
             </summary>
             <p className="mt-3 text-base leading-relaxed text-muted-foreground">الفحص المعتاد قطرات دم قليلة من وخزة كعب أو إصبع تُجفف على بطاقة خاصة وتُرسل إلى المختبر؛ وتستطيع العائلات تعلم جمعها في المنزل. الرضع يُفحصون أكثر — عادة كل أسبوع في السنة الأولى — ثم كل أسبوعين في الطفولة المبكرة وشهريًا مع نمو الأطفال، مع فحوصات إضافية أثناء المرض أو تغيير الحمية. البالغون يُفحصون أقل، لكن المتابعة لا تتوقف أبدًا لأن مستوى الدم هو ما يخبر الفريق أن الحمية صحيحة.</p>
           </details>
@@ -248,9 +248,9 @@ export default function PkuArabicPage() {
             <summary className="flex cursor-pointer list-none items-start justify-between gap-3">
               <span className="min-w-0 flex-1">
                 <span className="block text-lg font-extrabold leading-snug text-[#1B4F72]">ما فحص حديثي الولادة (فحص غوثري)؟</span>
-                <span className="mt-1 block truncate text-sm text-muted-foreground group-open:hidden">هو فحص الدم بوخزة الكعب في الأيام الأولى من العمر — عادة عند عمر 3 إلى 4 أيام — الذي يكتشف PKU قبل ظهور أي أعراض.</span>
+                <span className="mt-1 block truncate text-sm text-muted-foreground group-open:hidden">هو فحص الدم بوخزة الكعب في الأيام الأولى من العمر — عادة عند عمر 3 إلى 4 أيام — الذي يكتشف PKU قبل ظهور أي…</span>
               </span>
-              <span aria-hidden="true" className="mt-1 shrink-0 rounded-full bg-[#1B4F72] px-2.5 py-1 text-xs font-bold text-white group-open:rotate-180">▾</span>
+              <span aria-hidden="true" className="mt-1 shrink-0 rounded-full bg-[#1B4F72] px-3 py-1.5 text-xs font-bold text-white"><span className="group-open:hidden">اقرأ المزيد</span><span className="hidden group-open:inline">إظهار أقل</span></span>
             </summary>
             <p className="mt-3 text-base leading-relaxed text-muted-foreground">هو فحص الدم بوخزة الكعب في الأيام الأولى من العمر — عادة عند عمر 3 إلى 4 أيام — الذي يكتشف PKU قبل ظهور أي أعراض. تُجمع قطرات دم قليلة على ورق نشاف وتُفحص لارتفاع الفينيل ألانين. سُمّي الفحص باسم الدكتور روبرت غوثري الذي طوره في الستينيات. النتيجة الإيجابية ليست تشخيصًا نهائيًا: يُرسل الرضيع بسرعة لفحوصات دم تأكيدية، وإذا تأكد PKU تبدأ الحمية الخاصة في الأيام الأولى — وهو التوقيت الذي يحمي الدماغ.</p>
           </details>
@@ -258,9 +258,9 @@ export default function PkuArabicPage() {
             <summary className="flex cursor-pointer list-none items-start justify-between gap-3">
               <span className="min-w-0 flex-1">
                 <span className="block text-lg font-extrabold leading-snug text-[#1B4F72]">هل تستطيع المرأة المصابة بـ PKU إنجاب طفل سليم؟</span>
-                <span className="mt-1 block truncate text-sm text-muted-foreground group-open:hidden">نعم، مع التخطيط.</span>
+                <span className="mt-1 block truncate text-sm text-muted-foreground group-open:hidden">نعم، مع التخطيط. تستطيع المرأة المصابة إنجاب طفل سليم، لكن فينيل ألانين دمها يجب أن يكون مضبوطًا بدقة قبل…</span>
               </span>
-              <span aria-hidden="true" className="mt-1 shrink-0 rounded-full bg-[#1B4F72] px-2.5 py-1 text-xs font-bold text-white group-open:rotate-180">▾</span>
+              <span aria-hidden="true" className="mt-1 shrink-0 rounded-full bg-[#1B4F72] px-3 py-1.5 text-xs font-bold text-white"><span className="group-open:hidden">اقرأ المزيد</span><span className="hidden group-open:inline">إظهار أقل</span></span>
             </summary>
             <p className="mt-3 text-base leading-relaxed text-muted-foreground">نعم، مع التخطيط. تستطيع المرأة المصابة إنجاب طفل سليم، لكن فينيل ألانين دمها يجب أن يكون مضبوطًا بدقة قبل الحمل وطوال الحمل — المستويات العالية عند الأم تؤذي دماغ الجنين وقلبه الناميين حتى لو شعرت الأم أنها بخير. هذا يسمى متلازمة PKU الأمومية وهو قابل للوقاية: الفريق الطبي يعدّل الحمية ويزيد المتابعة ويتابع الحمل عن قرب. على النساء المصابات التواصل مع فريقهن الطبي قبل إيقاف منع الحمل.</p>
           </details>
@@ -268,9 +268,9 @@ export default function PkuArabicPage() {
             <summary className="flex cursor-pointer list-none items-start justify-between gap-3">
               <span className="min-w-0 flex-1">
                 <span className="block text-lg font-extrabold leading-snug text-[#1B4F72]">هل تستطيع الأم المصابة بـ PKU إرضاع طفلها؟</span>
-                <span className="mt-1 block truncate text-sm text-muted-foreground group-open:hidden">عادة نعم، مع الإرشاد.</span>
+                <span className="mt-1 block truncate text-sm text-muted-foreground group-open:hidden">عادة نعم، مع الإرشاد. الأم المصابة التي تُبقي فينيل ألانين دمها ضمن النطاق تستطيع عمومًا الإرضاع؛ كمية…</span>
               </span>
-              <span aria-hidden="true" className="mt-1 shrink-0 rounded-full bg-[#1B4F72] px-2.5 py-1 text-xs font-bold text-white group-open:rotate-180">▾</span>
+              <span aria-hidden="true" className="mt-1 shrink-0 rounded-full bg-[#1B4F72] px-3 py-1.5 text-xs font-bold text-white"><span className="group-open:hidden">اقرأ المزيد</span><span className="hidden group-open:inline">إظهار أقل</span></span>
             </summary>
             <p className="mt-3 text-base leading-relaxed text-muted-foreground">عادة نعم، مع الإرشاد. الأم المصابة التي تُبقي فينيل ألانين دمها ضمن النطاق تستطيع عمومًا الإرضاع؛ كمية الفينيل ألانين في حليبها تعكس مستوى دمها، وهو سبب إضافي لأهمية تحكمها بعد الولادة. إذا لم يكن الطفل مصابًا، تُشجَّع الرضاعة كأي أم. وإذا كان الطفل مصابًا أيضًا، تتبع التغذية خطة الطفل الخاصة مع التركيبة الخالية والمتابعة. الفريق الطبي ينصح كل أم على حدة.</p>
           </details>
@@ -278,9 +278,9 @@ export default function PkuArabicPage() {
             <summary className="flex cursor-pointer list-none items-start justify-between gap-3">
               <span className="min-w-0 flex-1">
                 <span className="block text-lg font-extrabold leading-snug text-[#1B4F72]">هل توجد أدوية غير الحمية؟</span>
-                <span className="mt-1 block truncate text-sm text-muted-foreground group-open:hidden">لبعض المرضى نعم.</span>
+                <span className="mt-1 block truncate text-sm text-muted-foreground group-open:hidden">لبعض المرضى نعم. السابروبتيرين (والسيبيابتيرين الأحدث) قد يخفض الفينيل ألانين عند من يستجيبون له، وأحيانًا…</span>
               </span>
-              <span aria-hidden="true" className="mt-1 shrink-0 rounded-full bg-[#1B4F72] px-2.5 py-1 text-xs font-bold text-white group-open:rotate-180">▾</span>
+              <span aria-hidden="true" className="mt-1 shrink-0 rounded-full bg-[#1B4F72] px-3 py-1.5 text-xs font-bold text-white"><span className="group-open:hidden">اقرأ المزيد</span><span className="hidden group-open:inline">إظهار أقل</span></span>
             </summary>
             <p className="mt-3 text-base leading-relaxed text-muted-foreground">لبعض المرضى نعم. السابروبتيرين (والسيبيابتيرين الأحدث) قد يخفض الفينيل ألانين عند من يستجيبون له، وأحيانًا يسمح ببروتين طبيعي أكثر — لكن بعد فحص استجابة فقط، مع استمرار الحمية والمتابعة. البيغفالياز علاج بالحقن للبالغين (16 سنة فأكثر في بعض البلدان) ذوي المستويات غير المضبوطة؛ وقد يخفف الحمية كثيرًا عند المستجيبين تحت إشراف مختص. توفر هذه الأدوية في المغرب محدود حاليًا، فعلى العائلات سؤال مركزها الطبي عما هو متاح.</p>
           </details>
@@ -288,9 +288,9 @@ export default function PkuArabicPage() {
             <summary className="flex cursor-pointer list-none items-start justify-between gap-3">
               <span className="min-w-0 flex-1">
                 <span className="block text-lg font-extrabold leading-snug text-[#1B4F72]">هل يمكن فحص PKU قبل الولادة أو فحص الحاملين؟</span>
-                <span className="mt-1 block truncate text-sm text-muted-foreground group-open:hidden">نعم.</span>
+                <span className="mt-1 block truncate text-sm text-muted-foreground group-open:hidden">نعم. الفحص الجيني لجين PAH يستطيع تحديد الحاملين في العائلة بعد معرفة تغيرات الجين لديها، والفحص قبل الولادة…</span>
               </span>
-              <span aria-hidden="true" className="mt-1 shrink-0 rounded-full bg-[#1B4F72] px-2.5 py-1 text-xs font-bold text-white group-open:rotate-180">▾</span>
+              <span aria-hidden="true" className="mt-1 shrink-0 rounded-full bg-[#1B4F72] px-3 py-1.5 text-xs font-bold text-white"><span className="group-open:hidden">اقرأ المزيد</span><span className="hidden group-open:inline">إظهار أقل</span></span>
             </summary>
             <p className="mt-3 text-base leading-relaxed text-muted-foreground">نعم. الفحص الجيني لجين PAH يستطيع تحديد الحاملين في العائلة بعد معرفة تغيرات الجين لديها، والفحص قبل الولادة أثناء الحمل ممكن في مراكز متخصصة. الفحص أفيد للعائلات التي لديها طفل مصاب أو تعرف أنها حاملة، ويُقرن دائمًا باستشارة وراثية حتى يفهم الوالدان النتائج وخياراتهما. فحص حديثي الولادة يبقى ضروريًا لكل طفل مهما كان تاريخ العائلة.</p>
           </details>
@@ -298,9 +298,9 @@ export default function PkuArabicPage() {
             <summary className="flex cursor-pointer list-none items-start justify-between gap-3">
               <span className="min-w-0 flex-1">
                 <span className="block text-lg font-extrabold leading-snug text-[#1B4F72]">لماذا يسبب PKU غير المعالج رائحة عفنة وبشرة وشعرًا أفتح؟</span>
-                <span className="mt-1 block truncate text-sm text-muted-foreground group-open:hidden">عندما يتراكم الفينيل ألانين يحوّل الجسم بعضه إلى مواد أخرى منها حمض الفينيل أسيتيك، الذي يعطي البول والعرق رائحة عفنة — إحدى العلامات الكلاسيكية التي كان الأطباء يبحثون عنها قبل وجود الفحص.</span>
+                <span className="mt-1 block truncate text-sm text-muted-foreground group-open:hidden">عندما يتراكم الفينيل ألانين يحوّل الجسم بعضه إلى مواد أخرى منها حمض الفينيل أسيتيك، الذي يعطي البول والعرق…</span>
               </span>
-              <span aria-hidden="true" className="mt-1 shrink-0 rounded-full bg-[#1B4F72] px-2.5 py-1 text-xs font-bold text-white group-open:rotate-180">▾</span>
+              <span aria-hidden="true" className="mt-1 shrink-0 rounded-full bg-[#1B4F72] px-3 py-1.5 text-xs font-bold text-white"><span className="group-open:hidden">اقرأ المزيد</span><span className="hidden group-open:inline">إظهار أقل</span></span>
             </summary>
             <p className="mt-3 text-base leading-relaxed text-muted-foreground">عندما يتراكم الفينيل ألانين يحوّل الجسم بعضه إلى مواد أخرى منها حمض الفينيل أسيتيك، الذي يعطي البول والعرق رائحة عفنة — إحدى العلامات الكلاسيكية التي كان الأطباء يبحثون عنها قبل وجود الفحص. الفينيل ألانين العالي يعيق أيضًا صنع الميلانين، صبغة الجلد والشعر، فالأطفال غير المعالجين غالبًا أفتح بشرة وشعرًا وعيونًا من عائلاتهم. العلامتان تختفيان مع العلاج، وبفحص حديثي الولادة يُعالج معظم الأطفال اليوم قبل ظهورهما أصلًا.</p>
           </details>
@@ -308,9 +308,9 @@ export default function PkuArabicPage() {
             <summary className="flex cursor-pointer list-none items-start justify-between gap-3">
               <span className="min-w-0 flex-1">
                 <span className="block text-lg font-extrabold leading-snug text-[#1B4F72]">هل يستطيع طفلي الصيام في رمضان؟</span>
-                <span className="mt-1 block truncate text-sm text-muted-foreground group-open:hidden">هذا يحتاج نصيحة طبية فردية، وعلى العائلات سؤال فريقها الطبي قبل رمضان بوقت كافٍ.</span>
+                <span className="mt-1 block truncate text-sm text-muted-foreground group-open:hidden">هذا يحتاج نصيحة طبية فردية، وعلى العائلات سؤال فريقها الطبي قبل رمضان بوقت كافٍ. الصيام خطر على كثير من…</span>
               </span>
-              <span aria-hidden="true" className="mt-1 shrink-0 rounded-full bg-[#1B4F72] px-2.5 py-1 text-xs font-bold text-white group-open:rotate-180">▾</span>
+              <span aria-hidden="true" className="mt-1 shrink-0 rounded-full bg-[#1B4F72] px-3 py-1.5 text-xs font-bold text-white"><span className="group-open:hidden">اقرأ المزيد</span><span className="hidden group-open:inline">إظهار أقل</span></span>
             </summary>
             <p className="mt-3 text-base leading-relaxed text-muted-foreground">هذا يحتاج نصيحة طبية فردية، وعلى العائلات سؤال فريقها الطبي قبل رمضان بوقت كافٍ. الصيام خطر على كثير من المصابين: ساعات طويلة دون طعام أو تركيبة قد ترفع فينيل ألانين الدم لأن الجسم الجائع يفكك بروتينه الخاص، والتركيبة الطبية تحتاج أن تتوزع على اليوم. الأطفال المصابون يُنصحون عمومًا بعدم الصيام. بعض البالغين المستقرين يناقشون خططًا معدّلة مع فريقهم — مثل التركيبة والطعام المحسوب بين المغرب والفجر مع متابعة دم أقرب — لكن لا أحد يصوم بالتخمين. حماية الدماغ أولًا، والشريعة نفسها تعذر من يضره الصيام.</p>
           </details>
@@ -318,9 +318,9 @@ export default function PkuArabicPage() {
             <summary className="flex cursor-pointer list-none items-start justify-between gap-3">
               <span className="min-w-0 flex-1">
                 <span className="block text-lg font-extrabold leading-snug text-[#1B4F72]">أين نجد التركيبة الخاصة والأطعمة قليلة البروتين في المغرب؟ وهل توجد مساعدة في التكلفة؟</span>
-                <span className="mt-1 block truncate text-sm text-muted-foreground group-open:hidden">الوصول في المغرب ما زال صعبًا: التركيبة الخالية من الفينيل ألانين والأطعمة قليلة البروتين لا تتوفر بانتظام، وعلبة حليب PKU الخاص تكلف حوالي 500 درهم (نحو 48 دولارًا).</span>
+                <span className="mt-1 block truncate text-sm text-muted-foreground group-open:hidden">الوصول في المغرب ما زال صعبًا: التركيبة الخالية من الفينيل ألانين والأطعمة قليلة البروتين لا تتوفر بانتظام،…</span>
               </span>
-              <span aria-hidden="true" className="mt-1 shrink-0 rounded-full bg-[#1B4F72] px-2.5 py-1 text-xs font-bold text-white group-open:rotate-180">▾</span>
+              <span aria-hidden="true" className="mt-1 shrink-0 rounded-full bg-[#1B4F72] px-3 py-1.5 text-xs font-bold text-white"><span className="group-open:hidden">اقرأ المزيد</span><span className="hidden group-open:inline">إظهار أقل</span></span>
             </summary>
             <p className="mt-3 text-base leading-relaxed text-muted-foreground">الوصول في المغرب ما زال صعبًا: التركيبة الخالية من الفينيل ألانين والأطعمة قليلة البروتين لا تتوفر بانتظام، وعلبة حليب PKU الخاص تكلف حوالي 500 درهم (نحو 48 دولارًا). العائلات تحصل عادة على الإمدادات عبر المراكز الطبية ومراكز طب الأطفال في المدن الكبيرة وصيدليات المستشفيات وجمعيات المرضى، وبعضها يعتمد على إمدادات تُجلب من الخارج. المغرب لا يملك بعد فحصًا شاملًا لحديثي الولادة ولا تعويضًا روتينيًا عن تغذية PKU، ولهذا تهم المناصرة: HMEMSA تدعم تبادل الخبرة بين الأطباء المغاربة والأمريكيين وتناصر مرضى PKU وعائلاتهم. على العائلات البقاء على تواصل مع مركزها الطبي وجمعيات المرضى لآخر معلومات الإمداد والدعم.</p>
           </details>
