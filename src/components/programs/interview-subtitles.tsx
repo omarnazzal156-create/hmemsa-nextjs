@@ -277,15 +277,20 @@ const menuLinks: [string, string][] = [
 
 export function InterviewSubtitles() {
   return (
-    <aside className="rounded-2xl bg-[#1B4F72] p-5 text-white shadow-2xl ring-1 ring-[#87CEEB] lg:sticky lg:top-24">
-      <h3 className="text-lg font-bold">PKU Menu</h3>
-      <nav aria-label="PKU page menu" className="mt-3">
-        <ul className="space-y-1">
+    <div className="space-y-4 lg:sticky lg:top-24">
+      <nav
+        aria-label="PKU menu"
+        className="overflow-hidden rounded-2xl bg-[#1B4F72] shadow-2xl ring-1 ring-[#87CEEB]"
+      >
+        <p className="px-5 pt-5 text-sm font-bold uppercase tracking-[0.2em] text-[#87CEEB]">
+          PKU Menu
+        </p>
+        <ul className="mt-2 pb-3">
           {menuLinks.map(([label, href]) => (
             <li key={href}>
               <a
                 href={href}
-                className="block rounded-lg px-3 py-2 font-medium text-white hover:bg-white/15"
+                className="block px-5 py-2.5 text-sm font-semibold uppercase tracking-wide text-white hover:bg-white/15"
               >
                 {label}
               </a>
@@ -293,17 +298,19 @@ export function InterviewSubtitles() {
           ))}
         </ul>
       </nav>
-      <div className="mt-6 border-t border-white/25 pt-5">
-        <h3 className="text-lg font-bold">English subtitles</h3>
+      <section className="rounded-2xl bg-[#1B4F72] p-5 text-white shadow-2xl ring-1 ring-[#87CEEB]">
+        <h3 className="text-base font-bold uppercase tracking-wide">
+          English subtitles
+        </h3>
         <p className="mt-1 text-sm text-white/80">
           Read while you watch. Tap any time to jump to that moment.
         </p>
         <div className="mt-3">
           <SubtitleList cues={english} />
         </div>
-      </div>
-      <div className="mt-6 border-t border-white/25 pt-5">
-        <h3 className="text-lg font-bold" dir="rtl" lang="ar">
+      </section>
+      <section className="rounded-2xl bg-[#1B4F72] p-5 text-white shadow-2xl ring-1 ring-[#87CEEB]">
+        <h3 className="text-base font-bold" dir="rtl" lang="ar">
           الترجمة العربية
         </h3>
         <p className="mt-1 text-sm text-white/80" dir="rtl" lang="ar">
@@ -312,7 +319,7 @@ export function InterviewSubtitles() {
         <div className="mt-3">
           <SubtitleList cues={arabic} dir="rtl" />
         </div>
-      </div>
-    </aside>
+      </section>
+    </div>
   );
 }

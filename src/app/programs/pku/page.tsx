@@ -64,8 +64,8 @@ export default function PkuPage() {
         <p className="pt-4 text-sm font-semibold uppercase tracking-wide text-[#1B4F72]">
           HMEMSA • Morocco
         </p>
-        <h1 className="mx-auto mt-3 max-w-3xl text-4xl font-bold tracking-tight sm:text-5xl">
-          PKU: Found Early, Treated for Life
+        <h1 className="mx-auto mt-3 max-w-3xl text-4xl font-extrabold tracking-tight text-[#1B4F72] sm:text-5xl">
+          PKU — Phenylketonuria
         </h1>
         <p className="mt-5 text-lg text-muted-foreground">
           Phenylketonuria (PKU) is a rare inherited condition in which the
@@ -75,32 +75,9 @@ export default function PkuPage() {
         </p>
       </div>
 
-      <nav
-        aria-label="PKU contents"
-        className="mx-auto mt-10 flex max-w-3xl flex-wrap items-center justify-center gap-2"
-      >
-        <Button asChild variant="outline" className="border-[#1B4F72] text-[#1B4F72] hover:bg-[#1B4F72] hover:text-white">
-          <Link href="#video">PKU Video</Link>
-        </Button>
-        <Button asChild variant="outline" className="border-[#1B4F72] text-[#1B4F72] hover:bg-[#1B4F72] hover:text-white">
-          <Link href="#video-arabic">العربية</Link>
-        </Button>
-        <Button asChild variant="outline" className="border-[#1B4F72] text-[#1B4F72] hover:bg-[#1B4F72] hover:text-white">
-          <Link href="#story">Fatiha&apos;s Story</Link>
-        </Button>
-        <Button asChild variant="outline" className="border-[#1B4F72] text-[#1B4F72] hover:bg-[#1B4F72] hover:text-white">
-          <Link href="#interview">Full Interview</Link>
-        </Button>
-        <Button asChild variant="outline" className="border-[#1B4F72] text-[#1B4F72] hover:bg-[#1B4F72] hover:text-white">
-          <Link href="#faq">Questions</Link>
-        </Button>
-        <Button asChild variant="outline" className="border-[#1B4F72] text-[#1B4F72] hover:bg-[#1B4F72] hover:text-white">
-          <Link href="#social">Social Media</Link>
-        </Button>
-        <Button asChild variant="outline" className="border-[#1B4F72] text-[#1B4F72] hover:bg-[#1B4F72] hover:text-white">
-          <Link href="#contact">Contact</Link>
-        </Button>
-      </nav>
+      <div className="mt-10 grid items-start gap-8 lg:grid-cols-[300px_1fr]">
+        <InterviewSubtitles />
+        <div>
 
       <section
         id="video"
@@ -249,9 +226,7 @@ export default function PkuPage() {
           English and Arabic subtitles are in the blue menu on the left —
           read while you watch.
         </p>
-        <div className="mt-6 grid items-start gap-6 lg:grid-cols-[340px_1fr]">
-          <InterviewSubtitles />
-          <div className="overflow-hidden rounded-2xl shadow-2xl ring-1 ring-[#87CEEB]">
+        <div className="mt-6 overflow-hidden rounded-2xl shadow-2xl ring-1 ring-[#87CEEB]">
             <div className="aspect-video w-full">
               <iframe
                 src="https://www.youtube-nocookie.com/embed/koRtGUw68tU?rel=0"
@@ -261,7 +236,6 @@ export default function PkuPage() {
                 allowFullScreen
               />
             </div>
-          </div>
         </div>
         <p className="mt-4 text-center text-sm text-muted-foreground" dir="rtl" lang="ar">
           المقابلة الكاملة لفتيحة (18 دقيقة): التشخيص، والتركيبة التي هي
@@ -973,6 +947,8 @@ export default function PkuPage() {
           </Button>
         </div>
       </section>
+        </div>
+      </div>
     </div>
   );
 }
