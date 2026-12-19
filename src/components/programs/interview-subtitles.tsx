@@ -1,3 +1,7 @@
+"use client";
+
+import { useEffect, useRef, useState } from "react";
+
 // Fatiha interview subtitles (English + Arabic), prepared Dec 19, 2026.
 // YouTube does not allow attaching captions to another channel's video,
 // so these render as readable, tappable subtitle lines under the embed.
@@ -230,7 +234,7 @@ const arabic: [number, string, string][] = [
   [1030, "17:10", "الروابط التي تتكون تجعل غير الملتزمين بالحمية يلتزمون بها، وجلسات النفسانيين تمنحهم القوة."],
   [1046, "17:26", "جمعيات PKU الأمريكية بدأت أيضًا تنظم جهودًا لدعم أطفال المغرب، وهذا يشجعني على الاستمرار."],
   [1068, "17:48", "رسالتي الأخيرة."],
-  [1076, "17:56", "للأمهات: كاين الأمل."],
+  [1076, "17:56", "للأمهات: هناك أمل."],
   [1085, "18:05", "التزموا بالحمية بجدية ولا تحنّوا على الأطفال بدافع الشفقة، لأن الطفل الذي يرفض اليوم"],
   [1100, "18:20", "سيعيش حياة طبيعية غدًا."],
   [1108, "18:28", "وللدولة: ابدأوا التشخيص المبكر على الصعيد الوطني لإنقاذ هؤلاء الأطفال ووفّروا المنتوجات."],
@@ -265,34 +269,63 @@ function SubtitleList({
   );
 }
 
-const menuLinks: [string, string][] = [
-  ["PKU Video", "#video"],
-  ["العربية", "#video-arabic"],
-  ["Fatiha's Story", "#story"],
-  ["Full Interview", "#interview"],
-  ["Questions", "#faq"],
-  ["Social Media", "#social"],
-  ["Contact", "#contact"],
+const menuLinks: [string, string, string][] = [
+  ["PKU Video", "فيديو الفينيل كيتونوريا", "#video"],
+  ["Arabic Video", "الفيديو بالعربية", "#video-arabic"],
+  ["Fatiha's Story", "قصة فتيحة", "#story"],
+  ["Full Interview", "المقابلة الكاملة", "#interview"],
+  ["Questions", "الأسئلة", "#faq"],
+  ["Social Media", "وسائل التواصل", "#social"],
+  ["Contact", "تواصل معنا", "#contact"],
 ];
 
 export function InterviewSubtitles() {
+  const anchorRef = useRef<HTMLDivElement>(null);
+  const [pinned, setPinned] = useState(false);
+
+  // Keep the PKU menu visible for the whole page: once the sidebar's
+  // natural spot scrolls up to the header line, pin it in place so it
+  // stays on screen all the way down (including past the page end).
+  useEffect(() => {
+    const onScroll = () => {
+      const anchor = anchorRef.current;
+      if (!anchor) return;
+      setPinned(anchor.getBoundingClientRect().top <= 80);
+    };
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("resize", onScroll);
+    return () => {
+      window.removeEventListener("scroll", onScroll);
+      window.removeEventListener("resize", onScroll);
+    };
+  }, []);
+
   return (
-    <div className="space-y-4 sticky top-20 max-h-[calc(100vh-6rem)] overflow-y-auto pr-1 lg:top-24">
+    <div ref={anchorRef} className="relative">
+    <div
+      className={
+        pinned
+          ? "space-y-4 fixed top-20 z-40 max-h-[calc(100vh-6rem)] w-[118px] overflow-y-auto pr-1 left-[max(1rem,calc((100vw_-_80rem)/2_+_1rem))] sm:left-[max(1.5rem,calc((100vw_-_80rem)/2_+_1.5rem))] lg:top-24 lg:w-[300px] lg:left-[max(2rem,calc((100vw_-_80rem)/2_+_2rem))]"
+          : "space-y-4 max-h-[calc(100vh-6rem)] overflow-y-auto pr-1"
+      }
+    >
       <nav
         aria-label="PKU menu"
         className="overflow-hidden rounded-2xl bg-[#1B4F72] shadow-2xl ring-1 ring-[#87CEEB]"
       >
         <p className="px-3 pt-4 text-xs font-bold uppercase tracking-[0.15em] text-[#87CEEB] lg:px-5 lg:pt-5 lg:text-sm lg:tracking-[0.2em]">
-          PKU Menu
+          PKU Menu · قائمة الفينيل كيتونوريا
         </p>
         <ul className="mt-2 pb-3">
-          {menuLinks.map(([label, href]) => (
+          {menuLinks.map(([label, labelAr, href]) => (
             <li key={href}>
               <a
                 href={href}
-                className="block px-3 py-2 text-[11px] font-semibold uppercase tracking-wide text-white hover:bg-white/15 lg:px-5 lg:py-2.5 lg:text-sm"
+                className="block px-3 py-2 text-white hover:bg-white/15 lg:px-5 lg:py-2.5"
               >
-                {label}
+                <span className="block text-[11px] font-semibold uppercase tracking-wide lg:text-sm">{label}</span>
+                <span className="block text-[11px] font-semibold lg:text-sm" dir="rtl" lang="ar">{labelAr}</span>
               </a>
             </li>
           ))}
@@ -319,6 +352,67 @@ export function InterviewSubtitles() {
         <div className="mt-3">
           <SubtitleList cues={arabic} dir="rtl" />
         </div>
+      </section>
+    </div>
+
+      <section className="rounded-2xl bg-[#1B4F72] p-3 text-white shadow-2xl ring-1 ring-[#87CEEB] lg:p-5">
+        <h3 className="text-base font-bold uppercase tracking-wide">
+          All subtitles
+        </h3>
+        <p className="mt-1 text-sm text-white/80" dir="rtl" lang="ar">
+          كل الترجمات
+        </p>
+        <ul className="mt-3 space-y-1 text-sm">
+          {[
+            ["Fatiha interview — English", "/programs/pku/pku-interview-en.vtt"],
+            ["Fatiha interview — العربية", "/programs/pku/pku-interview-ar.vtt"],
+            ["Story — English", "/programs/pku/pku-story-en.vtt"],
+            ["Story — العربية", "/programs/pku/pku-story-ar.vtt"],
+            ["Story — Français", "/programs/pku/pku-story-fr.vtt"],
+            ["Story — Español", "/programs/pku/pku-story-es.vtt"],
+            ["Story — اردو", "/programs/pku/pku-story-ur.vtt"],
+            ["Conference — English", "/programs/pku/pku-conference-en.vtt"],
+            ["Conference — العربية", "/programs/pku/pku-conference-ar.vtt"],
+          ].map(([label, href]) => (
+            <li key={href}>
+              <a
+                href={href}
+                download
+                className="block rounded-lg px-3 py-2 font-medium text-white hover:bg-white/15"
+              >
+                {label}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <section className="rounded-2xl bg-[#1B4F72] p-3 text-white shadow-2xl ring-1 ring-[#87CEEB] lg:p-5">
+        <h3 className="text-base font-bold" dir="rtl" lang="ar">
+          الموارد العربية
+        </h3>
+        <ul className="mt-3 space-y-1 text-sm" dir="rtl" lang="ar">
+          {[
+            ["فيديو الفينيل كيتونوريا بالعربية", "#video-arabic"],
+            ["قصة فتيحة بالعربية", "#story"],
+            ["ترجمة مقابلة فتيحة", "/programs/pku/pku-interview-ar.vtt"],
+            ["ترجمة القصة", "/programs/pku/pku-story-ar.vtt"],
+            ["ترجمة المؤتمر", "/programs/pku/pku-conference-ar.vtt"],
+            ["أسئلة شائعة بالعربية", "#faq"],
+            ["الفينيل كيتونوريا في المغرب", "#morocco"],
+            ["SOS PKU Maroc على فيسبوك", "https://www.facebook.com/SOSPKUMaroc"],
+          ].map(([label, href]) => (
+            <li key={href}>
+              <a
+                href={href}
+                {...(href.startsWith("http") ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+                className="block rounded-lg px-3 py-2 font-medium text-white hover:bg-white/15"
+              >
+                {label}
+              </a>
+            </li>
+          ))}
+        </ul>
       </section>
     </div>
   );
