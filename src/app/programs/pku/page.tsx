@@ -57,8 +57,8 @@ export default function PkuPage() {
         <Image
           src="/programs/pku/hmemsa-logo.jpg"
           alt="HMEMSA logo"
-          width={96}
-          height={96}
+          width={56}
+          height={56}
           className="absolute right-0 top-0 rounded-full ring-2 ring-[#87CEEB]"
         />
         <p className="pt-4 text-sm font-semibold uppercase tracking-wide text-[#1B4F72]">
