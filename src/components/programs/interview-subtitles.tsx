@@ -266,14 +266,14 @@ function SubtitleList({
   );
 }
 
-const menuLinks: [string, string, string][] = [
-  ["PKU Video", "فيديو الفينيل كيتونوريا", "#video"],
-  ["Arabic Video", "الفيديو بالعربية", "#video-arabic"],
-  ["Fatiha's Story", "قصة فتيحة", "#story"],
-  ["Full Interview", "المقابلة الكاملة", "#interview"],
-  ["Questions", "الأسئلة", "#faq"],
-  ["Social Media", "وسائل التواصل", "#social"],
-  ["Contact", "تواصل معنا", "#contact"],
+const menuLinks: [string, string][] = [
+  ["PKU Video", "#video"],
+  ["Fatiha's Story", "#story"],
+  ["Full Interview", "#interview"],
+  ["Questions", "#faq"],
+  ["Social Media", "#social"],
+  ["Contact", "#contact"],
+  ["العربية", "/programs/pku/arabic"],
 ];
 
 export function InterviewSubtitles() {
@@ -292,14 +292,13 @@ export function InterviewSubtitles() {
           PKU Menu · قائمة الفينيل كيتونوريا
         </p>
         <ul className="mt-2 pb-3">
-          {menuLinks.map(([label, labelAr, href]) => (
+          {menuLinks.map(([label, href]) => (
             <li key={href}>
               <a
                 href={href}
                 className="block px-3 py-2 text-white hover:bg-white/15 lg:px-5 lg:py-2.5"
               >
                 <span className="block text-[11px] font-semibold uppercase tracking-wide lg:text-sm">{label}</span>
-                <span className="block text-[11px] font-semibold lg:text-sm" dir="rtl" lang="ar">{labelAr}</span>
               </a>
             </li>
           ))}
