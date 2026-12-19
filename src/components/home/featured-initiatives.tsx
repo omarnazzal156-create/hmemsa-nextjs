@@ -8,7 +8,9 @@ import {
   CardHeader,
   CardTitle,
 } from "@/components/ui/card";
+import Link from "next/link";
 import { Book, HeartPulse, Utensils } from "lucide-react";
+import { Button } from "@/components/ui/button";
 
 const initiatives = [
   {
@@ -16,6 +18,8 @@ const initiatives = [
     description:
       "HMEMSA facilitates the exchange of expertise between Moroccan and US doctors. Advocate and support PKU patients.",
     icon: HeartPulse,
+    href: "/programs/pku#video",
+    cta: "Watch the PKU video",
   },
   {
     title: "Education",
@@ -61,7 +65,11 @@ export function FeaturedInitiatives() {
                   <CardDescription>{initiative.description}</CardDescription>
                 </CardHeader>
                 <CardContent>
-                  {/* Add more content or stats here */}
+                  {"href" in initiative && initiative.href ? (
+                    <Button asChild className="w-full">
+                      <Link href={initiative.href}>{initiative.cta}</Link>
+                    </Button>
+                  ) : null}
                 </CardContent>
               </Card>
             </motion.div>

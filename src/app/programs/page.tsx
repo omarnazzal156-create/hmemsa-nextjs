@@ -125,4 +125,16 @@ const programs = [
     duration: "December 2026",
     href: "/programs/meknes-neonatal-training-mission",
   },
+  {
+    id: 5,
+    slug: "pku",
+    title: "PKU Support",
+    description:
+      "Supporting PKU patients and families through Moroccan–U.S. doctor expertise exchange, advocacy, and education about early testing and lifelong care.",
+    image: "/programs/pku/pku-video-poster.png",
+    location: "Morocco",
+    participants: "136",
+    duration: "Ongoing",
+    href: "/programs/pku",
+  },
 ];
