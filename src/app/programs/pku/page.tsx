@@ -73,9 +73,14 @@ export default function PkuPage() {
           protein. When PKU is found early and treated every day, children
           can be protected from serious harm.
         </p>
+        <p className="mx-auto mt-3 max-w-2xl text-justify text-lg text-muted-foreground" dir="rtl" lang="ar">
+          الفينيل كيتونوريا مرض وراثي نادر لا يستطيع فيه الجسم تكسير
+          الفينيل ألانين، وهو لبنة من لبنات البروتين. عندما يُكتشف المرض
+          مبكرًا ويُعالج كل يوم، يمكن حماية الأطفال من أذى خطير.
+        </p>
       </div>
 
-      <div className="mt-10 grid items-start gap-8 lg:grid-cols-[300px_1fr]">
+      <div className="mt-10 grid items-start gap-4 sm:gap-8 grid-cols-[118px_1fr] lg:grid-cols-[300px_1fr]">
         <InterviewSubtitles />
         <div>
 
@@ -89,6 +94,7 @@ export default function PkuPage() {
           className="text-center text-3xl font-bold tracking-tight text-[#1B4F72]"
         >
           Watch the PKU video
+          <span className="mt-2 block text-xl font-bold text-[#1B4F72]" dir="rtl" lang="ar">شاهد فيديو الفينيل كيتونوريا</span>
         </h2>
         <div className="mt-6 overflow-hidden rounded-2xl shadow-2xl ring-1 ring-[#87CEEB]">
           <AutoplayVideo
@@ -123,6 +129,7 @@ export default function PkuPage() {
           className="text-center text-3xl font-bold tracking-tight text-[#1B4F72]"
         >
           PKU video in Arabic (العربية)
+          <span className="mt-2 block text-xl font-bold text-[#1B4F72]" dir="rtl" lang="ar">فيديو الفينيل كيتونوريا بالعربية</span>
         </h2>
         <div className="mt-6 overflow-hidden rounded-2xl shadow-2xl ring-1 ring-[#87CEEB]">
           <video
@@ -154,6 +161,7 @@ export default function PkuPage() {
           className="text-center text-3xl font-bold tracking-tight text-[#1B4F72]"
         >
           Strong, Independent, Serving Others
+          <span className="mt-2 block text-xl font-bold text-[#1B4F72]" dir="rtl" lang="ar">أقوياء، مستقلون، يخدمون غيرهم</span>
         </h2>
         <p className="mx-auto mt-4 max-w-2xl text-justify text-muted-foreground">
           Fatiha&apos;s story: a mother whose daughter was saved by a
@@ -248,6 +256,7 @@ export default function PkuPage() {
         <div className="mx-auto max-w-2xl text-center">
           <h2 id="pku-care-heading" className="text-3xl font-bold tracking-tight text-[#1B4F72]">
             Early testing. Daily care. Lifelong support.
+          <span className="mt-2 block text-xl font-bold text-[#1B4F72]" dir="rtl" lang="ar">كشف مبكر. رعاية يومية. دعم مدى الحياة.</span>
           </h2>
           <p className="mt-4 text-muted-foreground">
             PKU care works best when families get clear answers early and
@@ -844,6 +853,7 @@ export default function PkuPage() {
       <section aria-labelledby="pku-morocco-heading" className="mt-16">
         <h2 id="pku-morocco-heading" className="text-center text-3xl font-bold text-[#1B4F72]">
           PKU in Morocco
+          <span className="mt-2 block text-xl font-bold text-[#1B4F72]" dir="rtl" lang="ar">الفينيل كيتونوريا في المغرب</span>
         </h2>
         <div className="mx-auto mt-6 max-w-3xl space-y-4 text-muted-foreground">
           <p>
@@ -878,6 +888,7 @@ export default function PkuPage() {
       <section id="social" aria-labelledby="pku-social-heading" className="mt-16 scroll-mt-24">
         <h2 id="pku-social-heading" className="text-center text-3xl font-bold text-[#1B4F72]">
           Social Media
+          <span className="mt-2 block text-xl font-bold text-[#1B4F72]" dir="rtl" lang="ar">وسائل التواصل الاجتماعي</span>
         </h2>
         <p className="mx-auto mt-3 max-w-2xl text-justify text-muted-foreground">
           PKU stories, conference coverage, and family updates from our

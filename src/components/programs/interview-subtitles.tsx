@@ -277,12 +277,12 @@ const menuLinks: [string, string][] = [
 
 export function InterviewSubtitles() {
   return (
-    <div className="space-y-4 lg:sticky lg:top-24">
+    <div className="space-y-4 sticky top-20 max-h-[calc(100vh-6rem)] overflow-y-auto pr-1 lg:top-24">
       <nav
         aria-label="PKU menu"
         className="overflow-hidden rounded-2xl bg-[#1B4F72] shadow-2xl ring-1 ring-[#87CEEB]"
       >
-        <p className="px-5 pt-5 text-sm font-bold uppercase tracking-[0.2em] text-[#87CEEB]">
+        <p className="px-3 pt-4 text-xs font-bold uppercase tracking-[0.15em] text-[#87CEEB] lg:px-5 lg:pt-5 lg:text-sm lg:tracking-[0.2em]">
           PKU Menu
         </p>
         <ul className="mt-2 pb-3">
@@ -290,7 +290,7 @@ export function InterviewSubtitles() {
             <li key={href}>
               <a
                 href={href}
-                className="block px-5 py-2.5 text-sm font-semibold uppercase tracking-wide text-white hover:bg-white/15"
+                className="block px-3 py-2 text-[11px] font-semibold uppercase tracking-wide text-white hover:bg-white/15 lg:px-5 lg:py-2.5 lg:text-sm"
               >
                 {label}
               </a>
@@ -298,7 +298,7 @@ export function InterviewSubtitles() {
           ))}
         </ul>
       </nav>
-      <section className="rounded-2xl bg-[#1B4F72] p-5 text-white shadow-2xl ring-1 ring-[#87CEEB]">
+      <section className="rounded-2xl bg-[#1B4F72] p-3 text-white shadow-2xl ring-1 ring-[#87CEEB] lg:p-5">
         <h3 className="text-base font-bold uppercase tracking-wide">
           English subtitles
         </h3>
