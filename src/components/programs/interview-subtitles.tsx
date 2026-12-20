@@ -249,7 +249,7 @@ function SubtitleList({
     <div dir={dir} className="max-h-72 overflow-y-auto pr-1">
       <ul className="space-y-2">
         {cues.map(([seconds, label, text]) => (
-          <li key={seconds} className="flex gap-3 text-sm leading-relaxed text-white">
+          <li key={seconds} className="flex gap-2 text-xs leading-relaxed text-white lg:gap-3 lg:text-sm">
             <a
               href={`https://www.youtube.com/watch?v=${VIDEO_ID}&t=${seconds}s`}
               target="_blank"
@@ -258,7 +258,7 @@ function SubtitleList({
             >
               {label}
             </a>
-            <span>{text}</span>
+            <span className="min-w-0 break-words">{text}</span>
           </li>
         ))}
       </ul>
@@ -289,7 +289,7 @@ export function InterviewSubtitles() {
         className="overflow-hidden rounded-2xl bg-[#1B4F72] shadow-2xl ring-1 ring-[#87CEEB]"
       >
         <p className="px-3 pt-4 text-xs font-bold uppercase tracking-[0.15em] text-[#87CEEB] lg:px-5 lg:pt-5 lg:text-sm lg:tracking-[0.2em]">
-          PKU Menu · قائمة الفينيل كيتونوريا
+          PKU Menu
         </p>
         <ul className="mt-2 pb-3">
           {menuLinks.map(([label, href]) => (
