@@ -273,7 +273,6 @@ const menuLinks: [string, string][] = [
   ["Questions", "#faq"],
   ["Social Media", "#social"],
   ["Contact", "#contact"],
-  ["العربية", "/programs/pku/arabic"],
 ];
 
 export function InterviewSubtitles() {
@@ -309,9 +308,7 @@ export function InterviewSubtitles() {
         <h3 className="text-base font-bold" dir="rtl" lang="ar">
           الترجمة العربية
         </h3>
-        <p className="mt-1 text-sm text-white/80" dir="rtl" lang="ar">
-          اقرأ أثناء المشاهدة. اضغط أي وقت للانتقال إلى تلك اللحظة.
-        </p>
+        
         <div className="mt-3">
           <SubtitleList cues={arabic} dir="rtl" />
         </div>
@@ -322,20 +319,15 @@ export function InterviewSubtitles() {
         <h3 className="text-base font-bold uppercase tracking-wide">
           All subtitles
         </h3>
-        <p className="mt-1 text-sm text-white/80" dir="rtl" lang="ar">
-          كل الترجمات
-        </p>
+        
         <ul className="mt-3 space-y-1 text-sm">
           {[
             ["Fatiha interview — English", "/programs/pku/pku-interview-en.vtt"],
-            ["Fatiha interview — العربية", "/programs/pku/pku-interview-ar.vtt"],
             ["Story — English", "/programs/pku/pku-story-en.vtt"],
-            ["Story — العربية", "/programs/pku/pku-story-ar.vtt"],
             ["Story — Français", "/programs/pku/pku-story-fr.vtt"],
             ["Story — Español", "/programs/pku/pku-story-es.vtt"],
             ["Story — اردو", "/programs/pku/pku-story-ur.vtt"],
             ["Conference — English", "/programs/pku/pku-conference-en.vtt"],
-            ["Conference — العربية", "/programs/pku/pku-conference-ar.vtt"],
           ].map(([label, href]) => (
             <li key={href}>
               <a
@@ -350,33 +342,7 @@ export function InterviewSubtitles() {
         </ul>
       </section>
 
-      <section className="rounded-2xl bg-[#1B4F72] p-3 text-white shadow-2xl ring-1 ring-[#87CEEB] lg:p-5">
-        <h3 className="text-base font-bold" dir="rtl" lang="ar">
-          الموارد العربية
-        </h3>
-        <ul className="mt-3 space-y-1 text-sm" dir="rtl" lang="ar">
-          {[
-            ["فيديو الفينيل كيتونوريا بالعربية", "#video-arabic"],
-            ["قصة فتيحة بالعربية", "#story"],
-            ["ترجمة مقابلة فتيحة", "/programs/pku/pku-interview-ar.vtt"],
-            ["ترجمة القصة", "/programs/pku/pku-story-ar.vtt"],
-            ["ترجمة المؤتمر", "/programs/pku/pku-conference-ar.vtt"],
-            ["أسئلة شائعة بالعربية", "#faq"],
-            ["الفينيل كيتونوريا في المغرب", "#morocco"],
-            ["SOS PKU Maroc على فيسبوك", "https://www.facebook.com/SOSPKUMaroc"],
-          ].map(([label, href]) => (
-            <li key={href}>
-              <a
-                href={href}
-                {...(href.startsWith("http") ? { target: "_blank", rel: "noopener noreferrer" } : {})}
-                className="block rounded-lg px-3 py-2 font-medium text-white hover:bg-white/15"
-              >
-                {label}
-              </a>
-            </li>
-          ))}
-        </ul>
-      </section>
+      
     </div>
   );
 }
