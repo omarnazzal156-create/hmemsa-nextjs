@@ -44,14 +44,6 @@ export default function PkuArabicPage() {
             <li key={href}><a href={href} className="block rounded-lg px-3 py-2 text-sm font-semibold text-white hover:bg-white/15">{label}</a></li>
           ))}
         </ul>
-        <div className="border-t border-white/20 px-5 py-3">
-          <p className="text-xs font-bold text-[#87CEEB]">تنزيل الترجمات</p>
-          <ul className="mt-1 flex flex-wrap gap-1">
-            {[["ترجمة المقابلة","/programs/pku/pku-interview-ar.vtt"],["ترجمة المؤتمر","/programs/pku/pku-conference-ar.vtt"],["ترجمة القصة","/programs/pku/pku-story-ar.vtt"]].map(([label,href])=>(
-              <li key={href}><a href={href} download className="block rounded-lg px-3 py-1.5 text-sm font-medium text-white hover:bg-white/15">{label}</a></li>
-            ))}
-          </ul>
-        </div>
       </nav>
 
 
@@ -105,7 +97,7 @@ export default function PkuArabicPage() {
           <p className="text-sm leading-relaxed">
             المقابلة الكاملة: التشخيص، وقاعدة البيضة الواحدة، والأطفال
             الذين بدأوا يمشون، والتركيبة كدواء، وفحص العشرين درهمًا الذي
-            ينقذ مستقبل طفل. الترجمة العربية متوفرة للتنزيل من القائمة.
+            ينقذ مستقبل طفل. الترجمة العربية متوفرة للتنزيل هنا.
           </p>
           <div className="mt-3 flex flex-wrap gap-2">
             <Button asChild variant="outline" className="border-white text-white hover:bg-white hover:text-[#1B4F72]">
