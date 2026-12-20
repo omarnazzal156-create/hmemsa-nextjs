@@ -129,16 +129,10 @@ export default function PkuPage() {
           Strong, Independent, Serving Others
           
         </h2>
-        <p className="mx-auto mt-4 max-w-2xl text-justify text-muted-foreground">
-          Fatiha&apos;s story: a mother whose daughter was saved by a
-          newborn heel-prick test in America, and who now fights for the
-          same simple test for every newborn in Morocco. Captions are
-          available in English, Arabic, French, Spanish, and Urdu — use
-          the CC button on the player.
-        <div className="mt-4 rounded-2xl bg-[#1B4F72] p-5 text-white shadow-2xl ring-1 ring-[#87CEEB]">
+        <div className="mx-auto mt-4 max-w-2xl rounded-2xl bg-[#1B4F72] p-5 text-white shadow-2xl ring-1 ring-[#87CEEB]">
           <p className="text-sm leading-relaxed">Fatiha's story in two minutes: her daughter was saved by the newborn test in America, and she now fights for the same simple test for every newborn in Morocco — so children can be strong, independent, and of service to others.</p>
+          <p className="mt-2 text-sm leading-relaxed">Captions are available in English, Arabic, French, Spanish, and Urdu — use the CC button on the player.</p>
         </div>
-        </p>
         
         <div className="mt-6 overflow-hidden rounded-2xl shadow-2xl ring-1 ring-[#87CEEB]">
           <video
