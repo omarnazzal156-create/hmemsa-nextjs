@@ -304,17 +304,7 @@ export function InterviewSubtitles() {
           ))}
         </ul>
       </nav>
-      <section className="rounded-2xl bg-[#1B4F72] p-3 text-white shadow-2xl ring-1 ring-[#87CEEB] lg:p-5">
-        <h3 className="text-base font-bold uppercase tracking-wide">
-          English subtitles
-        </h3>
-        <p className="mt-1 text-sm text-white/80">
-          Read while you watch. Tap any time to jump to that moment.
-        </p>
-        <div className="mt-3">
-          <SubtitleList cues={english} />
-        </div>
-      </section>
+      
       <section className="rounded-2xl bg-[#1B4F72] p-5 text-white shadow-2xl ring-1 ring-[#87CEEB]">
         <h3 className="text-base font-bold" dir="rtl" lang="ar">
           الترجمة العربية
