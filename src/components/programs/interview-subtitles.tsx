@@ -298,7 +298,7 @@ export function InterviewSubtitles() {
                 href={href}
                 className="block px-3 py-2 text-white hover:bg-white/15 lg:px-5 lg:py-2.5"
               >
-                <span className="block text-[11px] font-semibold uppercase tracking-wide lg:text-sm">{label}</span>
+                <span className="block text-[10px] font-semibold uppercase leading-snug tracking-normal lg:text-sm lg:tracking-wide">{label}</span>
               </a>
             </li>
           ))}

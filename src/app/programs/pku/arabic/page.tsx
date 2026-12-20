@@ -37,14 +37,20 @@ export default function PkuArabicPage() {
           </Button>
         </div>
       </div>
-      <nav aria-label="قائمة الفينيل كيتونوريا" className="sticky top-20 z-20 mx-auto mt-10 max-w-4xl overflow-hidden rounded-2xl bg-[#1B4F72] shadow-2xl ring-1 ring-[#87CEEB] lg:top-24">
-        <p className="px-5 pt-4 text-sm font-bold text-[#87CEEB]">قائمة الفينيل كيتونوريا</p>
-        <ul className="mt-2 flex flex-wrap gap-1 px-3 pb-4">
-          {[["الفيديو","#video"],["قصة فتيحة","#story"],["المقابلة الكاملة","#interview"],["الرعاية","#care"],["الفينيل كيتونوريا في المغرب","#morocco"],["الأسئلة","#faq"],["التواصل","#contact"],["English","/programs/pku"]].map(([label,href])=>(
-            <li key={href}><a href={href} className="block rounded-lg px-3 py-2 text-sm font-semibold text-white hover:bg-white/15">{label}</a></li>
-          ))}
-        </ul>
-      </nav>
+      <div className="mt-10 grid items-start gap-4 sm:gap-8 grid-cols-[118px_minmax(0,1fr)] lg:grid-cols-[300px_minmax(0,1fr)]">
+        <div className="relative self-stretch">
+          <div className="sticky top-20 max-h-[calc(100vh-6rem)] overflow-y-auto pl-1 lg:top-24">
+            <nav aria-label="قائمة الفينيل كيتونوريا" className="overflow-hidden rounded-2xl bg-[#1B4F72] shadow-2xl ring-1 ring-[#87CEEB]">
+              <p className="px-3 pt-4 text-xs font-bold text-[#87CEEB] lg:px-5 lg:pt-5 lg:text-sm">قائمة الفينيل كيتونوريا</p>
+              <ul className="mt-2 pb-3">
+                {[["الفيديو","#video"],["قصة فتيحة","#story"],["المقابلة الكاملة","#interview"],["الرعاية","#care"],["الفينيل كيتونوريا في المغرب","#morocco"],["الأسئلة","#faq"],["التواصل","#contact"],["English","/programs/pku"]].map(([label,href])=>(
+                  <li key={href}><a href={href} className="block px-3 py-2 text-white hover:bg-white/15 lg:px-5 lg:py-2.5"><span className="block text-[11px] font-semibold leading-snug lg:text-sm">{label}</span></a></li>
+                ))}
+              </ul>
+            </nav>
+          </div>
+        </div>
+        <div className="min-w-0">
 
 
       <section id="video" className="mx-auto mt-14 max-w-4xl scroll-mt-24">
@@ -372,6 +378,8 @@ export default function PkuArabicPage() {
           </Button>
         </div>
       </section>
+        </div>
+      </div>
     </div>
   );
 }
