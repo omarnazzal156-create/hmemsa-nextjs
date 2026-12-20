@@ -37,8 +37,25 @@ export default function PkuArabicPage() {
           </Button>
         </div>
       </div>
+      <nav aria-label="قائمة الفينيل كيتونوريا" className="sticky top-20 z-20 mx-auto mt-10 max-w-4xl overflow-hidden rounded-2xl bg-[#1B4F72] shadow-2xl ring-1 ring-[#87CEEB] lg:top-24">
+        <p className="px-5 pt-4 text-sm font-bold text-[#87CEEB]">قائمة الفينيل كيتونوريا</p>
+        <ul className="mt-2 flex flex-wrap gap-1 px-3 pb-4">
+          {[["الفيديو","#video"],["قصة فتيحة","#story"],["المقابلة الكاملة","#interview"],["الرعاية","#care"],["الفينيل كيتونوريا في المغرب","#morocco"],["الأسئلة","#faq"],["التواصل","#contact"],["English","/programs/pku"]].map(([label,href])=>(
+            <li key={href}><a href={href} className="block rounded-lg px-3 py-2 text-sm font-semibold text-white hover:bg-white/15">{label}</a></li>
+          ))}
+        </ul>
+        <div className="border-t border-white/20 px-5 py-3">
+          <p className="text-xs font-bold text-[#87CEEB]">تنزيل الترجمات</p>
+          <ul className="mt-1 flex flex-wrap gap-1">
+            {[["ترجمة المقابلة","/programs/pku/pku-interview-ar.vtt"],["ترجمة المؤتمر","/programs/pku/pku-conference-ar.vtt"],["ترجمة القصة","/programs/pku/pku-story-ar.vtt"]].map(([label,href])=>(
+              <li key={href}><a href={href} download className="block rounded-lg px-3 py-1.5 text-sm font-medium text-white hover:bg-white/15">{label}</a></li>
+            ))}
+          </ul>
+        </div>
+      </nav>
 
-      <section className="mx-auto mt-14 max-w-4xl">
+
+      <section id="video" className="mx-auto mt-14 max-w-4xl scroll-mt-24">
         <h2 className="text-center text-3xl font-bold text-[#1B4F72]">فيديو الفينيل كيتونوريا بالعربية</h2>
         <div className="mt-6 overflow-hidden rounded-2xl shadow-2xl ring-1 ring-[#87CEEB]">
           <video className="aspect-video w-full" controls poster="/programs/pku/pku-video-arabic-poster.png" src="/programs/pku/pku-video-arabic.mp4" />
@@ -53,7 +70,7 @@ export default function PkuArabicPage() {
         </div>
       </section>
 
-      <section className="mx-auto mt-14 max-w-4xl">
+      <section id="story" className="mx-auto mt-14 max-w-4xl scroll-mt-24">
         <h2 className="text-center text-3xl font-bold text-[#1B4F72]">أقوياء، مستقلون، يخدمون غيرهم</h2>
         <div className="mt-6 overflow-hidden rounded-2xl shadow-2xl ring-1 ring-[#87CEEB]">
           <video className="aspect-video w-full" controls poster="/programs/pku/pku-story-poster.png">
@@ -71,7 +88,7 @@ export default function PkuArabicPage() {
         </div>
       </section>
 
-      <section className="mx-auto mt-14 max-w-4xl">
+      <section id="interview" className="mx-auto mt-14 max-w-4xl scroll-mt-24">
         <h2 className="text-center text-3xl font-bold text-[#1B4F72]">المقابلة الكاملة لفتيحة</h2>
         <div className="mt-6 overflow-hidden rounded-2xl shadow-2xl ring-1 ring-[#87CEEB]">
           <div className="aspect-video w-full">
@@ -101,7 +118,29 @@ export default function PkuArabicPage() {
         </div>
       </section>
 
-      <section className="mx-auto mt-14 max-w-3xl">
+      
+      <section id="care" className="mx-auto mt-14 max-w-4xl scroll-mt-24">
+        <h2 className="text-center text-3xl font-bold text-[#1B4F72]">فحص مبكر. رعاية يومية. دعم مدى الحياة.</h2>
+        <div className="mt-8 grid gap-6 md:grid-cols-3">
+          {[["يُكتشف مبكرًا","يمكن اكتشاف الفينيل كيتونوريا بتحليل دم بسيط للمولود. النتيجة الإيجابية تحتاج تحليلًا تأكيديًا حتى يبدأ العلاج دون تأخير."],["يُعالج كل يوم","تشمل الرعاية تركيبة خاصة قليلة الفينيل ألانين أو غذاءً طبيًا، وأطعمة محسوبة بعناية، وتحاليل دم منتظمة مع متابعة الطبيب وأخصائي التغذية."],["مدعوم مدى الحياة","تيسّر المنظمة تبادل الخبرة بين الأطباء المغاربة والأمريكيين، وتناصر مرضى الفينيل كيتونوريا وعائلاتهم."]].map(([t,d])=>(
+            <div key={t} className="rounded-2xl border border-[#87CEEB] bg-white p-5 shadow-sm">
+              <h3 className="text-xl font-bold text-[#1B4F72]">{t}</h3>
+              <p className="mt-2 text-muted-foreground">{d}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section id="morocco" className="mx-auto mt-14 max-w-4xl scroll-mt-24">
+        <h2 className="text-center text-3xl font-bold text-[#1B4F72]">الفينيل كيتونوريا في المغرب</h2>
+        <p className="mx-auto mt-4 max-w-2xl text-justify text-muted-foreground">تيسّر المنظمة تبادل الخبرة بين الأطباء المغاربة والأمريكيين، وتناصر مرضى الفينيل كيتونوريا وتدعمهم. عداد أثر المنظمة يذكر 136 مستفيدًا من مرضى الفينيل كيتونوريا. قصص الفينيل كيتونوريا وتغطية المؤتمرات وأخبار العائلات من شريكنا جمعية SOS PKU Maroc.</p>
+        <div className="mt-6 flex flex-wrap justify-center gap-3">
+          <Button asChild className="bg-[#1B4F72] text-white hover:bg-[#1B4F72]/90"><a href="https://www.facebook.com/SOSPKUMaroc" target="_blank" rel="noopener noreferrer">جمعية SOS PKU Maroc على فيسبوك</a></Button>
+          <Button asChild variant="outline" className="border-[#1B4F72] text-[#1B4F72] hover:bg-[#1B4F72] hover:text-white"><a href="/donate">تبرع</a></Button>
+        </div>
+      </section>
+
+      <section id="faq" className="mx-auto mt-14 max-w-3xl scroll-mt-24">
         <h2 className="text-center text-3xl font-bold text-[#1B4F72]">أسئلة شائعة من العائلات</h2>
         <div className="mt-8 grid gap-4">
 <details className="group min-w-0 max-w-full rounded-2xl border border-[#87CEEB] bg-white p-5 shadow-sm" dir="rtl" lang="ar">
@@ -327,7 +366,7 @@ export default function PkuArabicPage() {
         </div>
       </section>
 
-      <section className="mx-auto mt-14 max-w-3xl text-center">
+      <section id="contact" className="mx-auto mt-14 max-w-3xl scroll-mt-24 text-center">
         <h2 className="text-3xl font-bold text-[#1B4F72]">وسائل التواصل والاتصال</h2>
         <div className="mt-6 flex flex-wrap items-center justify-center gap-3">
           <Button asChild className="bg-[#1B4F72] text-white hover:bg-[#1B4F72]/90">

@@ -25,29 +25,20 @@ const careCards = [
   {
     icon: TestTube2,
     title: "Found early",
-    titleAr: "يُكتشف مبكرًا",
     description:
       "PKU can be detected with a simple newborn blood test. A positive screen needs confirmatory testing so treatment can begin without delay.",
-    descriptionAr:
-      "يمكن اكتشاف الفينيل كيتونوريا بتحليل دم بسيط للمولود. النتيجة الإيجابية تحتاج تحليلًا تأكيديًا حتى يبدأ العلاج دون تأخير.",
   },
   {
     icon: Utensils,
     title: "Treated every day",
-    titleAr: "يُعالج كل يوم",
     description:
       "Care includes special low-phenylalanine formula or medical food, carefully planned foods, and regular blood tests with doctor and dietitian follow-up.",
-    descriptionAr:
-      "تشمل الرعاية تركيبة خاصة قليلة الفينيل ألانين أو غذاءً طبيًا، وأطعمة محسوبة بعناية، وتحاليل دم منتظمة مع متابعة الطبيب وأخصائي التغذية.",
   },
   {
     icon: Stethoscope,
     title: "Supported for life",
-    titleAr: "مدعوم مدى الحياة",
     description:
       "HMEMSA facilitates exchange of expertise between Moroccan and U.S. doctors and advocates for PKU patients and their families.",
-    descriptionAr:
-      "تيسّر المنظمة تبادل الخبرة بين الأطباء المغاربة والأمريكيين، وتناصر مرضى الفينيل كيتونوريا وعائلاتهم.",
   },
 ];
 
@@ -186,9 +177,8 @@ export default function PkuPage() {
         <p className="mx-auto mt-4 max-w-2xl text-justify text-muted-foreground">
           In her own words on Lalla Fatema TV: the diagnosis, the formula
           that is medicine, the children who began to walk, and the
-          20-dirham test that can save a child&apos;s future. English and
-          Arabic subtitles are in the blue menu on the left — read while
-          you watch.
+          20-dirham test that can save a child&apos;s future. English
+          subtitle files are linked in the blue menu on the left.
         </p>
         <div className="mt-6 overflow-hidden rounded-2xl shadow-2xl ring-1 ring-[#87CEEB]">
             <div className="aspect-video w-full">
@@ -226,11 +216,11 @@ export default function PkuPage() {
                 </div>
                 <CardTitle>
                   {card.title}
-                  <span className="mt-1 block text-base font-bold text-[#1B4F72]" dir="rtl" lang="ar">{card.titleAr}</span>
+                  
                 </CardTitle>
                 <CardDescription>
                   {card.description}
-                  <span className="mt-2 block text-right" dir="rtl" lang="ar">{card.descriptionAr}</span>
+                  
                 </CardDescription>
               </CardHeader>
             </Card>
@@ -480,39 +470,6 @@ export default function PkuPage() {
           </details>
         </div>
 
-        <div
-          className="mx-auto mt-10 grid max-w-4xl gap-6 md:grid-cols-2"
-          dir="rtl"
-          lang="ar"
-        >
-          
-
-          
-
-          
-
-          
-
-          
-
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-        </div>
       </section>
 
       <section aria-labelledby="pku-hmemsa-heading" className="mt-16">
@@ -526,11 +483,6 @@ export default function PkuPage() {
               HMEMSA facilitates the exchange of expertise between Moroccan
               and U.S. doctors, and advocates for and supports PKU patients.
               HMEMSA&apos;s impact counter lists 136 PKU beneficiaries.
-              <span className="mt-2 block" dir="rtl" lang="ar">
-                تيسّر المنظمة تبادل الخبرة بين الأطباء المغاربة
-                والأمريكيين، وتناصر مرضى الفينيل كيتونوريا وتدعمهم. عداد
-                أثر المنظمة يذكر 136 مستفيدًا من مرضى الفينيل كيتونوريا.
-              </span>
             </CardDescription>
           </CardHeader>
           <CardContent>
@@ -538,11 +490,11 @@ export default function PkuPage() {
               <Button asChild size="lg" className="h-auto whitespace-normal py-2.5 text-center bg-[#1B4F72] text-white hover:bg-[#1B4F72]/90">
                 <Link href="/donate">
                   <Heart className="mr-2 h-4 w-4" aria-hidden="true" />
-                  Donate · تبرع
+                  Donate
                 </Link>
               </Button>
               <Button asChild size="lg" variant="outline" className="h-auto whitespace-normal py-2.5 text-center border-[#1B4F72] text-[#1B4F72] hover:bg-[#1B4F72] hover:text-white">
-                <Link href="/contact">Contact HMEMSA · تواصل مع المنظمة</Link>
+                <Link href="/contact">Contact HMEMSA</Link>
               </Button>
             </div>
             <p className="mt-5 text-center text-sm text-muted-foreground">
@@ -597,14 +549,14 @@ export default function PkuPage() {
             <CardHeader>
               <CardTitle className="text-xl text-[#1B4F72]">
                 SOS PKU Maroc on Facebook
-                <span className="mt-1 block text-base font-bold text-[#1B4F72]" dir="rtl" lang="ar">جمعية SOS PKU Maroc على فيسبوك</span>
+                
               </CardTitle>
             </CardHeader>
             <CardContent>
               <p className="text-muted-foreground">Follow PKU updates and family stories from Morocco.</p>
               
               <Button asChild className="mt-4 h-auto whitespace-normal py-2.5 text-center bg-[#1B4F72] text-white hover:bg-[#1B4F72]/90">
-                <a href="https://www.facebook.com/SOSPKUMaroc" target="_blank" rel="noopener noreferrer">Open Facebook page · افتح صفحة فيسبوك</a>
+                <a href="https://www.facebook.com/SOSPKUMaroc" target="_blank" rel="noopener noreferrer">Open Facebook page</a>
               </Button>
             </CardContent>
           </Card>
@@ -612,7 +564,7 @@ export default function PkuPage() {
             <CardHeader>
               <CardTitle className="text-xl text-[#1B4F72]">
                 4th International PKU Conference
-                <span className="mt-1 block text-base font-bold text-[#1B4F72]" dir="rtl" lang="ar">المؤتمر الدولي الرابع حول الفينيل كيتونوريا</span>
+                
               </CardTitle>
             </CardHeader>
             <CardContent>
@@ -620,13 +572,13 @@ export default function PkuPage() {
               
               <div className="mt-4 flex flex-wrap gap-2">
                 <Button asChild variant="outline" className="border-[#1B4F72] text-[#1B4F72] hover:bg-[#1B4F72] hover:text-white">
-                  <a href="https://www.facebook.com/share/p/1DEBTfRfnU/" target="_blank" rel="noopener noreferrer">Photos · الصور</a>
+                  <a href="https://www.facebook.com/share/p/1DEBTfRfnU/" target="_blank" rel="noopener noreferrer">Photos</a>
                 </Button>
                 <Button asChild variant="outline" className="border-[#1B4F72] text-[#1B4F72] hover:bg-[#1B4F72] hover:text-white">
-                  <a href="https://www.facebook.com/share/p/1Etr6iKUoD/" target="_blank" rel="noopener noreferrer">Post · المنشور</a>
+                  <a href="https://www.facebook.com/share/p/1Etr6iKUoD/" target="_blank" rel="noopener noreferrer">Post</a>
                 </Button>
                 <Button asChild variant="outline" className="border-[#1B4F72] text-[#1B4F72] hover:bg-[#1B4F72] hover:text-white">
-                  <a href="https://facebook.com/reel/27514660171522846/" target="_blank" rel="noopener noreferrer">Video · الفيديو</a>
+                  <a href="https://facebook.com/reel/27514660171522846/" target="_blank" rel="noopener noreferrer">Video</a>
                 </Button>
               </div>
             </CardContent>
@@ -644,7 +596,7 @@ export default function PkuPage() {
         />
         <h2 id="pku-connect-heading" className="mt-4 text-2xl font-bold text-[#1B4F72]">
           Contact
-          <span className="mt-1 block text-lg font-bold text-[#1B4F72]" dir="rtl" lang="ar">تواصل معنا</span>
+          
         </h2>
 
         <p className="mx-auto mt-3 max-w-2xl text-justify text-muted-foreground">
@@ -655,7 +607,7 @@ export default function PkuPage() {
         <div className="mt-6 flex flex-wrap items-center justify-center gap-3">
           <Button asChild className="h-auto whitespace-normal py-2.5 text-center bg-[#1B4F72] text-white hover:bg-[#1B4F72]/90">
             <a href="https://www.facebook.com/SOSPKUMaroc" target="_blank" rel="noopener noreferrer">
-              SOS PKU Maroc on Facebook · على فيسبوك
+              SOS PKU Maroc on Facebook
             </a>
           </Button>
           <Button asChild variant="outline" className="border-[#1B4F72] text-[#1B4F72] hover:bg-[#1B4F72] hover:text-white">

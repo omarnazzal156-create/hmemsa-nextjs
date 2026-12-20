@@ -273,6 +273,7 @@ const menuLinks: [string, string][] = [
   ["Questions", "#faq"],
   ["Social Media", "#social"],
   ["Contact", "#contact"],
+  ["العربية", "/programs/pku/arabic"],
 ];
 
 export function InterviewSubtitles() {
@@ -303,21 +304,10 @@ export function InterviewSubtitles() {
           ))}
         </ul>
       </nav>
-      
-      <section className="rounded-2xl bg-[#1B4F72] p-5 text-white shadow-2xl ring-1 ring-[#87CEEB]">
-        <h3 className="text-base font-bold" dir="rtl" lang="ar">
-          الترجمة العربية
-        </h3>
-        
-        <div className="mt-3">
-          <SubtitleList cues={arabic} dir="rtl" />
-        </div>
-      </section>
-    </div>
 
       <section className="rounded-2xl bg-[#1B4F72] p-3 text-white shadow-2xl ring-1 ring-[#87CEEB] lg:p-5">
-        <h3 className="text-base font-bold uppercase tracking-wide">
-          All subtitles
+        <h3 className="text-[11px] font-bold uppercase tracking-wide lg:text-base">
+          Subtitles
         </h3>
         
         <ul className="mt-3 space-y-1 text-sm">
@@ -341,8 +331,7 @@ export function InterviewSubtitles() {
           ))}
         </ul>
       </section>
-
-      
+    </div>
     </div>
   );
 }
