@@ -248,7 +248,7 @@ export default function PkuPage() {
           className="text-center text-3xl font-bold tracking-tight text-[#1B4F72]"
         >
           Fatiha&apos;s full interview
-          <span className="mt-2 block text-xl font-bold text-[#1B4F72]" dir="rtl" lang="ar">المقابلة الكاملة لفتيحة (18 دقيقة)</span>
+          <span className="mt-2 block text-xl font-bold text-[#1B4F72]" dir="rtl" lang="ar">المقابلة الكاملة لفتيحة</span>
         </h2>
         <p className="mx-auto mt-4 max-w-2xl text-justify text-muted-foreground">
           In her own words on Lalla Fatema TV: the diagnosis, the formula
