@@ -305,32 +305,6 @@ export function InterviewSubtitles() {
         </ul>
       </nav>
 
-      <section className="rounded-2xl bg-[#1B4F72] p-3 text-white shadow-2xl ring-1 ring-[#87CEEB] lg:p-5">
-        <h3 className="text-[11px] font-bold uppercase tracking-wide lg:text-base">
-          Subtitles
-        </h3>
-        
-        <ul className="mt-3 space-y-1 text-sm">
-          {[
-            ["Fatiha interview — English", "/programs/pku/pku-interview-en.vtt"],
-            ["Story — English", "/programs/pku/pku-story-en.vtt"],
-            ["Story — Français", "/programs/pku/pku-story-fr.vtt"],
-            ["Story — Español", "/programs/pku/pku-story-es.vtt"],
-            ["Story — اردو", "/programs/pku/pku-story-ur.vtt"],
-            ["Conference — English", "/programs/pku/pku-conference-en.vtt"],
-          ].map(([label, href]) => (
-            <li key={href}>
-              <a
-                href={href}
-                download
-                className="block rounded-lg px-3 py-2 font-medium text-white hover:bg-white/15"
-              >
-                {label}
-              </a>
-            </li>
-          ))}
-        </ul>
-      </section>
     </div>
     </div>
   );
